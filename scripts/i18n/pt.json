@@ -93,6 +93,282 @@
 },
 {
 "k": "texto",
+"t": "Croqui 2D"
+},
+{
+"k": "texto",
+"t": "Medidas do terreno, dos lotes e da rua"
+},
+{
+"k": "texto",
+"t": "−"
+},
+{
+"k": "texto",
+"t": "Leques de vista"
+},
+{
+"k": "texto",
+"t": "2 vagas"
+},
+{
+"k": "texto",
+"t": "2A+T"
+},
+{
+"k": "texto",
+"t": "piso 7,9"
+},
+{
+"k": "texto",
+"t": "piso 7,4"
+},
+{
+"k": "texto",
+"t": "T94"
+},
+{
+"k": "texto",
+"t": "piso 9,6"
+},
+{
+"k": "texto",
+"t": "piso 9,1"
+},
+{
+"k": "texto",
+"t": "piso 8,2"
+},
+{
+"k": "texto",
+"t": "T60"
+},
+{
+"k": "texto",
+"t": "piso 10,2"
+},
+{
+"k": "texto",
+"t": "piso 6,7"
+},
+{
+"k": "texto",
+"t": "piso 7,7"
+},
+{
+"k": "texto",
+"t": "GUARDERIA"
+},
+{
+"k": "texto",
+"t": "P1 · 5,00"
+},
+{
+"k": "texto",
+"t": "P2 · 5,31"
+},
+{
+"k": "texto",
+"t": "P3 · 8,79"
+},
+{
+"k": "texto",
+"t": "P4 · 9,07"
+},
+{
+"k": "texto",
+"t": "P5 · 9,88"
+},
+{
+"k": "texto",
+"t": "P6 · 3,35"
+},
+{
+"k": "texto",
+"t": "P7 · 2,95"
+},
+{
+"k": "texto",
+"t": "P8 · 8,72"
+},
+{
+"k": "texto",
+"t": "P9 · 8,40"
+},
+{
+"k": "texto",
+"t": "P10 · 8,19"
+},
+{
+"k": "texto",
+"t": "PISTA 6,00 m · MÃO DUPLA"
+},
+{
+"k": "texto",
+"t": "calçada 1,20 m"
+},
+{
+"k": "texto",
+"t": "RUA PÚBLICA"
+},
+{
+"k": "texto",
+"t": "PRAIA DE BITUPITÁ"
+},
+{
+"k": "texto",
+"t": "MAR"
+},
+{
+"k": "texto",
+"t": "retorno ø 12 m"
+},
+{
+"k": "texto",
+"t": "deck 7,8 × 11,0"
+},
+{
+"k": "texto",
+"t": "entrada · pista 6,00 m"
+},
+{
+"k": "texto",
+"t": "N"
+},
+{
+"k": "texto",
+"t": "ÁREA 5.238,31 m² · PERÍMETRO 406,63 m · levantamento planialtimétrico de 27/01/2026 · SIRGAS 2000, fuso 24M"
+},
+{
+"k": "texto",
+"t": "Medidas em metros. Pn · cota = vértice do levantamento e sua cota. Curvas de nível a cada 1 m. Dentro de cada casa: profundidade × largura e cota do piso."
+},
+{
+"k": "texto",
+"t": "<1></1>T60 e T94 · casas térreas de 60 e 94 m²"
+},
+{
+"k": "texto",
+"t": "<1></1>2A+T · dois andares com terraço"
+},
+{
+"k": "texto",
+"t": "<1></1>guarderia de kite"
+},
+{
+"k": "texto",
+"t": "<1></1>deck de madeira com sombra"
+},
+{
+"k": "texto",
+"t": "<1></1>2 vagas por casa"
+},
+{
+"k": "texto",
+"t": "<1></1>piscina"
+},
+{
+"k": "texto",
+"t": "<1></1>pista de 6,00 m, mão dupla"
+},
+{
+"k": "texto",
+"t": "<1></1>vista do mar livre"
+},
+{
+"k": "texto",
+"t": "<1></1>vista bloqueada"
+},
+{
+"k": "texto",
+"t": "Estudo de implantação sobre o levantamento planialtimétrico de 27/01/2026. As casas do croqui e da maquete são apenas representativas: sugestões de como ocupar cada lote, em três modelos. Na frente, guarderia de kite e deck com sombra."
+},
+{
+"k": "texto",
+"t": "Vista 3D · 360°"
+},
+{
+"k": "texto",
+"t": "O relevo real, com as casas e a rua"
+},
+{
+"k": "texto",
+"t": "Girar 360°"
+},
+{
+"k": "texto",
+"t": "Da rua"
+},
+{
+"k": "texto",
+"t": "Do mar"
+},
+{
+"k": "texto",
+"t": "De cima"
+},
+{
+"k": "texto",
+"t": "Ver o mar da casa"
+},
+{
+"k": "texto",
+"t": "vista aérea"
+},
+{
+"k": "texto",
+"t": "casa 01 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 02 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 03 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 04 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 05 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 06 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 07 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 08 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 09 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 10 · térreo"
+},
+{
+"k": "texto",
+"t": "Arraste para girar · toque num lote ou numa linha da tabela para ver o leque de vista"
+},
+{
+"k": "texto",
+"t": "Estudo preliminar. Divisas, áreas e cotas vêm do levantamento; lotes, rua, casas, vagas e piscinas são simulação e dependem de projeto e aprovação. A vista não considera vizinhos nem vegetação."
+},
+{
+"k": "texto",
+"t": "Ver topografia"
+},
+{
+"k": "texto",
 "t": "Valores"
 },
 {
@@ -182,10 +458,6 @@
 {
 "k": "texto",
 "t": "Quarto 2"
-},
-{
-"k": "texto",
-"t": "MAR"
 },
 {
 "k": "texto",
@@ -386,278 +658,6 @@
 {
 "k": "texto",
 "t": "Plantas e imagens são sugestões de projeto, sem valor contratual. Os interiores são imagens ilustrativas geradas por computador, no estilo da Vila do Inglês, a casa da Terra Ventos no Preá; a paisagem foi simulada a partir de fotos reais do terreno, e a vista de cada casa depende do lote e do projeto."
-},
-{
-"k": "texto",
-"t": "Croqui 2D"
-},
-{
-"k": "texto",
-"t": "Medidas do terreno, dos lotes e da rua"
-},
-{
-"k": "texto",
-"t": "−"
-},
-{
-"k": "texto",
-"t": "Leques de vista"
-},
-{
-"k": "texto",
-"t": "2 vagas"
-},
-{
-"k": "texto",
-"t": "2A+T"
-},
-{
-"k": "texto",
-"t": "piso 7,9"
-},
-{
-"k": "texto",
-"t": "piso 7,4"
-},
-{
-"k": "texto",
-"t": "T94"
-},
-{
-"k": "texto",
-"t": "piso 9,6"
-},
-{
-"k": "texto",
-"t": "piso 9,1"
-},
-{
-"k": "texto",
-"t": "piso 8,2"
-},
-{
-"k": "texto",
-"t": "T60"
-},
-{
-"k": "texto",
-"t": "piso 10,2"
-},
-{
-"k": "texto",
-"t": "piso 6,7"
-},
-{
-"k": "texto",
-"t": "piso 7,7"
-},
-{
-"k": "texto",
-"t": "GUARDERIA"
-},
-{
-"k": "texto",
-"t": "P1 · 5,00"
-},
-{
-"k": "texto",
-"t": "P2 · 5,31"
-},
-{
-"k": "texto",
-"t": "P3 · 8,79"
-},
-{
-"k": "texto",
-"t": "P4 · 9,07"
-},
-{
-"k": "texto",
-"t": "P5 · 9,88"
-},
-{
-"k": "texto",
-"t": "P6 · 3,35"
-},
-{
-"k": "texto",
-"t": "P7 · 2,95"
-},
-{
-"k": "texto",
-"t": "P8 · 8,72"
-},
-{
-"k": "texto",
-"t": "P9 · 8,40"
-},
-{
-"k": "texto",
-"t": "P10 · 8,19"
-},
-{
-"k": "texto",
-"t": "PISTA 6,00 m · MÃO DUPLA"
-},
-{
-"k": "texto",
-"t": "calçada 1,20 m"
-},
-{
-"k": "texto",
-"t": "RUA PÚBLICA"
-},
-{
-"k": "texto",
-"t": "PRAIA DE BITUPITÁ"
-},
-{
-"k": "texto",
-"t": "retorno ø 12 m"
-},
-{
-"k": "texto",
-"t": "deck 7,8 × 11,0"
-},
-{
-"k": "texto",
-"t": "entrada · pista 6,00 m"
-},
-{
-"k": "texto",
-"t": "N"
-},
-{
-"k": "texto",
-"t": "ÁREA 5.238,31 m² · PERÍMETRO 406,63 m · levantamento planialtimétrico de 27/01/2026 · SIRGAS 2000, fuso 24M"
-},
-{
-"k": "texto",
-"t": "Medidas em metros. Pn · cota = vértice do levantamento e sua cota. Curvas de nível a cada 1 m. Dentro de cada casa: profundidade × largura e cota do piso."
-},
-{
-"k": "texto",
-"t": "<1></1>T60 e T94 · casas térreas de 60 e 94 m²"
-},
-{
-"k": "texto",
-"t": "<1></1>2A+T · dois andares com terraço"
-},
-{
-"k": "texto",
-"t": "<1></1>guarderia de kite"
-},
-{
-"k": "texto",
-"t": "<1></1>deck de madeira com sombra"
-},
-{
-"k": "texto",
-"t": "<1></1>2 vagas por casa"
-},
-{
-"k": "texto",
-"t": "<1></1>piscina"
-},
-{
-"k": "texto",
-"t": "<1></1>pista de 6,00 m, mão dupla"
-},
-{
-"k": "texto",
-"t": "<1></1>vista do mar livre"
-},
-{
-"k": "texto",
-"t": "<1></1>vista bloqueada"
-},
-{
-"k": "texto",
-"t": "Estudo de implantação sobre o levantamento planialtimétrico de 27/01/2026. As casas do croqui e da maquete são apenas representativas: sugestões de como ocupar cada lote, em três modelos. Na frente, guarderia de kite e deck com sombra."
-},
-{
-"k": "texto",
-"t": "Vista 3D · 360°"
-},
-{
-"k": "texto",
-"t": "O relevo real, com as casas e a rua"
-},
-{
-"k": "texto",
-"t": "Girar 360°"
-},
-{
-"k": "texto",
-"t": "Da rua"
-},
-{
-"k": "texto",
-"t": "Do mar"
-},
-{
-"k": "texto",
-"t": "De cima"
-},
-{
-"k": "texto",
-"t": "Ver o mar da casa"
-},
-{
-"k": "texto",
-"t": "vista aérea"
-},
-{
-"k": "texto",
-"t": "casa 01 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 02 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 03 · térreo"
-},
-{
-"k": "texto",
-"t": "casa 04 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 05 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 06 · térreo"
-},
-{
-"k": "texto",
-"t": "casa 07 · térreo"
-},
-{
-"k": "texto",
-"t": "casa 08 · térreo"
-},
-{
-"k": "texto",
-"t": "casa 09 · térreo"
-},
-{
-"k": "texto",
-"t": "casa 10 · térreo"
-},
-{
-"k": "texto",
-"t": "Arraste para girar · toque num lote ou numa linha da tabela para ver o leque de vista"
-},
-{
-"k": "texto",
-"t": "Estudo preliminar. Divisas, áreas e cotas vêm do levantamento; lotes, rua, casas, vagas e piscinas são simulação e dependem de projeto e aprovação. A vista não considera vizinhos nem vegetação."
-},
-{
-"k": "texto",
-"t": "Ver topografia"
 },
 {
 "k": "texto",
@@ -1492,6 +1492,86 @@
 "t": "Vídeo conceito: sobrevoo da vila La Linea, da rua de entrada até o deck da guarderia e o mar"
 },
 {
+"k": "atributo",
+"t": "Ferramentas do croqui"
+},
+{
+"k": "atributo",
+"t": "Diminuir o croqui"
+},
+{
+"k": "atributo",
+"t": "Ampliar o croqui"
+},
+{
+"k": "atributo",
+"t": "Croqui cotado, role para os lados"
+},
+{
+"k": "atributo",
+"t": "Croqui 2D cotado: divisas com medidas do levantamento, dez lotes com a medida de cada lado, rua interna de mão dupla, casas, vagas e piscinas. Praia à direita."
+},
+{
+"k": "atributo",
+"t": "Lote 1, 322,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 2, 329,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 3, 337,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 4, 345,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 5, 353,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 6, 361,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 7, 369,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 8, 377,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 9, 384,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 10, 391,8 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Legenda do croqui"
+},
+{
+"k": "atributo",
+"t": "Controles da vista 3D"
+},
+{
+"k": "atributo",
+"t": "Afastar"
+},
+{
+"k": "atributo",
+"t": "Aproximar"
+},
+{
+"k": "atributo",
+"t": "Maquete 3D do terreno com relevo, dez casas, rua interna, vagas e mar ao fundo. Arraste para girar."
+},
+{
 "k": "whatsapp",
 "t": "Olá! Vim pelo site bitupita.com e quero consultar a disponibilidade dos lotes."
 },
@@ -1590,86 +1670,6 @@
 {
 "k": "atributo",
 "t": "Corte esquemático do sobrado: térreo com sala e cozinha, segundo andar com duas suítes e terraço na cobertura, com a altura dos olhos em cada nível"
-},
-{
-"k": "atributo",
-"t": "Ferramentas do croqui"
-},
-{
-"k": "atributo",
-"t": "Diminuir o croqui"
-},
-{
-"k": "atributo",
-"t": "Ampliar o croqui"
-},
-{
-"k": "atributo",
-"t": "Croqui cotado, role para os lados"
-},
-{
-"k": "atributo",
-"t": "Croqui 2D cotado: divisas com medidas do levantamento, dez lotes com a medida de cada lado, rua interna de mão dupla, casas, vagas e piscinas. Praia à direita."
-},
-{
-"k": "atributo",
-"t": "Lote 1, 322,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 2, 329,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 3, 337,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 4, 345,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 5, 353,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 6, 361,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 7, 369,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 8, 377,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 9, 384,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 10, 391,8 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Legenda do croqui"
-},
-{
-"k": "atributo",
-"t": "Controles da vista 3D"
-},
-{
-"k": "atributo",
-"t": "Afastar"
-},
-{
-"k": "atributo",
-"t": "Aproximar"
-},
-{
-"k": "atributo",
-"t": "Maquete 3D do terreno com relevo, dez casas, rua interna, vagas e mar ao fundo. Arraste para girar."
 },
 {
 "k": "atributo",
