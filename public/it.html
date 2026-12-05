@@ -681,6 +681,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 .planta .leg i{width:14px;height:14px;border:1px solid rgba(20,36,49,.5);flex:none}
 .planta .leg i.fio{height:0;border:0;border-top:2px solid var(--mar);width:22px}
 .planta .leg i.fio.b{border-top:2px dashed #9A8F80}
+.lotes .sobrevoo{position:relative;background:var(--noite);line-height:0}
+.lotes .sobrevoo video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--noite)}
 #cena{position:relative;height:clamp(340px,56vw,660px);touch-action:pan-y;cursor:grab;background:#E6EEE9}
 #cena.arrasta{cursor:grabbing}
 #cena canvas{display:block;width:100%;height:100%}
@@ -1454,6 +1456,12 @@ dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transfo
         <span class="dica" id="dica">Trascina per ruotare · tocca un lotto o una riga della tabella per vedere il cono visivo</span>
       </div>
       <div class="nota"><span>Studio preliminare. Confini, aree e quote provengono dal rilievo; lotti, strada, case, posti auto e piscine sono una simulazione e dipendono dal progetto e dall’approvazione. La vista non tiene conto dei vicini né della vegetazione.</span><button type="button" id="abrir-planta">Vedi la topografia</button></div>
+    </div>
+    <div class="sub" id="sobrevoo"><div><span class="eyebrow">Video concept</span><h3>Sorvolo: dalla strada d’ingresso fino al mare</h3></div><p class="aviso">Immagini illustrative, generate al computer. Mostrano l’idea del villaggio, non il progetto finale.</p></div>
+    <div class="sobrevoo rv">
+      <video controls playsinline preload="none" poster="assets/video/la-linea-sobrevoo.jpg" width="1280" height="720" aria-label="Video concept: sorvolo del villaggio La Linea, dalla strada d’ingresso fino al deck del deposito kite e al mare">
+        <source src="assets/video/la-linea-sobrevoo.mp4" type="video/mp4">
+      </video>
     </div>
     <div class="sub" id="casas"><div><span class="eyebrow">Case · solo suggerimenti</span><h3>Tre modelli di casa: pianta e interni</h3></div><p class="aviso">Indicative. Le case non fanno parte del lotto né del prezzo: ogni acquirente realizza il proprio progetto.</p></div>
     <div class="modelos">
