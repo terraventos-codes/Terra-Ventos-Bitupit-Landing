@@ -681,6 +681,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 .planta .leg i{width:14px;height:14px;border:1px solid rgba(20,36,49,.5);flex:none}
 .planta .leg i.fio{height:0;border:0;border-top:2px solid var(--mar);width:22px}
 .planta .leg i.fio.b{border-top:2px dashed #9A8F80}
+.lotes .sobrevoo{position:relative;background:var(--noite);line-height:0}
+.lotes .sobrevoo video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--noite)}
 #cena{position:relative;height:clamp(340px,56vw,660px);touch-action:pan-y;cursor:grab;background:#E6EEE9}
 #cena.arrasta{cursor:grabbing}
 #cena canvas{display:block;width:100%;height:100%}
@@ -1454,6 +1456,12 @@ dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transfo
         <span class="dica" id="dica">Arrastra para girar · toca un lote o una fila de la tabla para ver su abanico de vista</span>
       </div>
       <div class="nota"><span>Estudio preliminar. Linderos, áreas y cotas proceden del levantamiento; lotes, calle, casas, aparcamientos y piscinas son una simulación y dependen de proyecto y aprobación. La vista no tiene en cuenta vecinos ni vegetación.</span><button type="button" id="abrir-planta">Ver topografía</button></div>
+    </div>
+    <div class="sub" id="sobrevoo"><div><span class="eyebrow">Vídeo concepto</span><h3>Sobrevuelo: de la calle de entrada hasta el mar</h3></div><p class="aviso">Imágenes ilustrativas, generadas por ordenador. Muestran la idea de la villa, no el proyecto final.</p></div>
+    <div class="sobrevoo rv">
+      <video controls playsinline preload="none" poster="assets/video/la-linea-sobrevoo.jpg" width="1280" height="720" aria-label="Vídeo concepto: sobrevuelo de la villa La Linea, de la calle de entrada hasta el deck de la guardería de kites y el mar">
+        <source src="assets/video/la-linea-sobrevoo.mp4" type="video/mp4">
+      </video>
     </div>
     <div class="sub" id="casas"><div><span class="eyebrow">Casas · solo sugerencias</span><h3>Tres modelos de casa: plano e interiores</h3></div><p class="aviso">Representativas. Las casas no forman parte del lote ni del precio: cada comprador hace su propio proyecto.</p></div>
     <div class="modelos">

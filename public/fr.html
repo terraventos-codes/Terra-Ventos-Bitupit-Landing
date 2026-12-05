@@ -681,6 +681,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 .planta .leg i{width:14px;height:14px;border:1px solid rgba(20,36,49,.5);flex:none}
 .planta .leg i.fio{height:0;border:0;border-top:2px solid var(--mar);width:22px}
 .planta .leg i.fio.b{border-top:2px dashed #9A8F80}
+.lotes .sobrevoo{position:relative;background:var(--noite);line-height:0}
+.lotes .sobrevoo video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--noite)}
 #cena{position:relative;height:clamp(340px,56vw,660px);touch-action:pan-y;cursor:grab;background:#E6EEE9}
 #cena.arrasta{cursor:grabbing}
 #cena canvas{display:block;width:100%;height:100%}
@@ -1454,6 +1456,12 @@ dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transfo
         <span class="dica" id="dica">Faites glisser pour tourner · touchez un lot ou une ligne du tableau pour voir son cône de vue</span>
       </div>
       <div class="nota"><span>Étude préliminaire. Limites, surfaces et cotes proviennent du relevé ; lots, rue, maisons, stationnements et piscines sont une simulation et dépendent du projet et de son approbation. La vue ne tient pas compte des voisins ni de la végétation.</span><button type="button" id="abrir-planta">Voir la topographie</button></div>
+    </div>
+    <div class="sub" id="sobrevoo"><div><span class="eyebrow">Vidéo concept</span><h3>Survol : de la rue d’entrée jusqu’à la mer</h3></div><p class="aviso">Images d’illustration, générées par ordinateur. Elles montrent l’idée du village, pas le projet final.</p></div>
+    <div class="sobrevoo rv">
+      <video controls playsinline preload="none" poster="assets/video/la-linea-sobrevoo.jpg" width="1280" height="720" aria-label="Vidéo concept : survol du village La Linea, de la rue d’entrée jusqu’au deck du local à kites et à la mer">
+        <source src="assets/video/la-linea-sobrevoo.mp4" type="video/mp4">
+      </video>
     </div>
     <div class="sub" id="casas"><div><span class="eyebrow">Maisons · simples suggestions</span><h3>Trois modèles de maison : plan et intérieurs</h3></div><p class="aviso">Indicatives. Les maisons ne font partie ni du lot ni du prix : chaque acheteur conçoit son propre projet.</p></div>
     <div class="modelos">

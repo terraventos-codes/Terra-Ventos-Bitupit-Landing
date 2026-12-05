@@ -861,6 +861,18 @@
 },
 {
 "k": "texto",
+"t": "Vídeo conceito"
+},
+{
+"k": "texto",
+"t": "Sobrevoo: da rua de entrada até o mar"
+},
+{
+"k": "texto",
+"t": "Imagens ilustrativas, geradas por computador. Mostram a ideia da vila, não o projeto final."
+},
+{
+"k": "texto",
 "t": "Casas · apenas sugestões"
 },
 {
@@ -1566,6 +1578,10 @@
 {
 "k": "atributo",
 "t": "Maquete 3D do terreno com relevo, dez casas, rua interna, vagas e mar ao fundo. Arraste para girar."
+},
+{
+"k": "atributo",
+"t": "Vídeo conceito: sobrevoo da vila La Linea, da rua de entrada até o deck da guarderia e o mar"
 },
 {
 "k": "atributo",
