@@ -5,19 +5,11 @@
 },
 {
 "k": "texto",
-"t": "O destino"
-},
-{
-"k": "texto",
-"t": "A região"
-},
-{
-"k": "texto",
-"t": "O terreno"
-},
-{
-"k": "texto",
 "t": "Lotes e valores"
+},
+{
+"k": "texto",
+"t": "As casas"
 },
 {
 "k": "texto",
@@ -25,7 +17,15 @@
 },
 {
 "k": "texto",
+"t": "Kite"
+},
+{
+"k": "texto",
 "t": "Localização"
+},
+{
+"k": "texto",
+"t": "A região"
 },
 {
 "k": "texto",
@@ -73,519 +73,319 @@
 },
 {
 "k": "texto",
-"t": "O nome"
-},
-{
-"k": "texto",
-"t": "La Linea<1>a linha</1>"
-},
-{
-"k": "texto",
-"t": "É aqui que o Ceará encontra o Piauí. Uma linha no mapa e, dos dois lados dela, o mesmo mar, o mesmo vento e um delta inteiro."
-},
-{
-"k": "texto",
-"t": "A divisa"
-},
-{
-"k": "texto",
-"t": "A última vila do litoral cearense. Do outro lado do rio já é Piauí."
-},
-{
-"k": "texto",
-"t": "O horizonte"
-},
-{
-"k": "texto",
-"t": "Mar aberto na frente e a linha do céu de ponta a ponta."
-},
-{
-"k": "texto",
-"t": "A maré"
-},
-{
-"k": "texto",
-"t": "Sobe e desce duas vezes por dia e redesenha a praia a cada vez."
-},
-{
-"k": "texto",
-"t": "Os currais"
-},
-{
-"k": "texto",
-"t": "Fileiras de mourões mar adentro: a pesca que a vila faz há gerações."
-},
-{
-"k": "texto",
-"t": "Dez lotes pé na areia sobre essa linha. Um endereço para quem escolhe viver na fronteira das coisas boas."
-},
-{
-"k": "texto",
-"t": "O destino · a 10 minutos de Curimãs"
-},
-{
-"k": "texto",
-"t": "Bitupitá ainda acorda com as canoas. Mar aberto, currais de pesca e uma praia inteira <1>sem pressa.</1> O litoral do Ceará como ele sempre foi."
-},
-{
-"k": "texto",
-"t": "Bitupitá é a praia ao lado de Curimãs, parada de quem faz downwind de kite pelo litoral oeste. Mesma costa, mesmo vento, e ainda quase ninguém."
-},
-{
-"k": "texto",
-"t": "Uma vila de pescadores de verdade: rede no varal, canoa na areia e o vento chegando todo dia à mesma hora."
-},
-{
-"k": "texto",
-"t": "Portão para a praia"
-},
-{
-"k": "texto",
-"t": "Duna e mar aberto"
-},
-{
-"k": "texto",
-"t": "O terreno em flor"
-},
-{
-"k": "texto",
-"t": "Do alto"
-},
-{
-"k": "texto",
-"t": "A vila, o vento<1/>e o mar"
-},
-{
-"k": "texto",
-"t": "Continue rolando. A costa passa de lado, como quem caminha pela praia."
-},
-{
-"k": "texto",
-"t": "A enseada"
-},
-{
-"k": "texto",
-"t": "Dunas, coqueiros e mar aberto"
-},
-{
-"k": "texto",
-"t": "A vila"
-},
-{
-"k": "texto",
-"t": "Canoas ancoradas diante das casas"
-},
-{
-"k": "texto",
-"t": "O vento"
-},
-{
-"k": "texto",
-"t": "Seis meses constantes para kite e foil"
-},
-{
-"k": "texto",
-"t": "A praia"
-},
-{
-"k": "texto",
-"t": "Areia larga, da vila até a arrebentação"
-},
-{
-"k": "texto",
-"t": "O caminho"
-},
-{
-"k": "texto",
-"t": "A estrada que chega à vila"
-},
-{
-"k": "texto",
-"t": "A região · o delta ao lado"
-},
-{
-"k": "texto",
-"t": "Onde os rios<1/>chegam ao mar"
-},
-{
-"k": "texto",
-"t": "Bitupitá faz parte da Área de Proteção Ambiental Delta do Parnaíba. No fim da praia, o estuário dos rios Timonha e Ubatuba abre um labirinto de mangue, bancos de areia e água calma. É por ele que passa a linha entre o Ceará e o Piauí."
-},
-{
-"k": "texto",
-"t": "Bitupitá"
-},
-{
-"k": "texto",
-"t": "O canal e os bancos de areia na maré baixa"
-},
-{
-"k": "texto",
-"t": "Cajueiro da Praia"
-},
-{
-"k": "texto",
-"t": "Sombra à beira-mar, no lado piauiense"
-},
-{
-"k": "texto",
-"t": "Barra Grande"
-},
-{
-"k": "texto",
-"t": "Curral de pesca na água calma"
-},
-{
-"k": "texto",
-"t": "Chaval"
-},
-{
-"k": "texto",
-"t": "Canoas no rio, junto ao mangue"
-},
-{
-"k": "texto",
-"t": "Delta do Parnaíba"
-},
-{
-"k": "texto",
-"t": "De barco entre os manguezais"
-},
-{
-"k": "texto",
-"t": "Fotos: Bitupitá, acervo Terra Ventos. Cajueiro da Praia, Barra Grande e Chaval, de Otávio Nogueira (<1>CC BY 2.0</1>). Delta do Parnaíba, de Chico Rasta/MTur. Imagens do Wikimedia Commons, recortadas."
-},
-{
-"k": "texto",
-"t": "currais de pesca"
-},
-{
-"k": "texto",
-"t": "PIAUÍ"
-},
-{
-"k": "texto",
-"t": "CEARÁ"
-},
-{
-"k": "texto",
-"t": "a linha"
-},
-{
-"k": "texto",
-"t": "rios Timonha e Ubatuba"
-},
-{
-"k": "texto",
-"t": "rio da Chapada"
-},
-{
-"k": "texto",
-"t": "berçário do peixe-boi"
-},
-{
-"k": "texto",
-"t": "Bitupitá · você está aqui"
-},
-{
-"k": "texto",
-"t": "Pontal das Almas"
-},
-{
-"k": "texto",
-"t": "a última praia do Ceará"
-},
-{
-"k": "texto",
-"t": "Lago Verde do Venâncio"
-},
-{
-"k": "texto",
-"t": "Curimãs · 10 min →"
-},
-{
-"k": "texto",
-"t": "Cajueiro Rei · base do peixe-boi"
-},
-{
-"k": "texto",
-"t": "Pedras da Miquelina"
-},
-{
-"k": "texto",
-"t": "← Barra Grande"
-},
-{
-"k": "texto",
-"t": "kitesurf"
-},
-{
-"k": "texto",
-"t": "mangue"
-},
-{
-"k": "texto",
-"t": "Grande Ilha"
-},
-{
-"k": "texto",
-"t": "<1>← Deslize o mapa. </1>Mapa esquemático, sem escala. Bitupitá integra a APA Delta do Parnaíba (ICMBio)."
-},
-{
-"k": "texto",
-"t": "O que fazer"
-},
-{
-"k": "texto",
-"t": "Muito além do kite"
-},
-{
-"k": "texto",
-"t": "O vento trouxe o kite, mas Bitupitá também é rio, mangue, pesca e festa. Nove programas para os dias sem prancha."
-},
-{
-"k": "texto",
-"t": "Barco pelo estuário"
-},
-{
-"k": "texto",
-"t": "Com pescadores da região, entre mangue, bancos de areia e ilhas como a Grande Ilha e a Ilha das Cunhãs."
-},
-{
-"k": "texto",
-"t": "Peixe-boi-marinho"
-},
-{
-"k": "texto",
-"t": "O estuário é berçário da espécie. Há uma torre de observação na baía e a base do ICMBio em Cajueiro da Praia."
-},
-{
-"k": "texto",
-"t": "Mangue de canoa"
-},
-{
-"k": "texto",
-"t": "A maior área de mangue do Ceará fica ao lado da vila. Vai-se de canoa, com quem conhece os canais."
-},
-{
-"k": "texto",
-"t": "Cavalo-marinho"
-},
-{
-"k": "texto",
-"t": "O passeio clássico de Barra Grande, do outro lado do rio: os guias mostram o animal no mangue e o devolvem à água."
-},
-{
-"k": "texto",
-"t": "Pesca e currais"
-},
-{
-"k": "texto",
-"t": "Ver as canoas chegando dos currais com o peixe do dia e comer esse peixe ali mesmo, na vila."
-},
-{
-"k": "texto",
-"t": "Caminhada ao Pontal"
-},
-{
-"k": "texto",
-"t": "Até o Pontal das Almas e o túmulo de Santa Adelaide, com guia da vila e a maré certa."
-},
-{
-"k": "texto",
-"t": "Observação de aves"
-},
-{
-"k": "texto",
-"t": "Garças, maçaricos e outras aves costeiras, residentes e migratórias, nos bancos de areia e no mangue."
-},
-{
-"k": "texto",
-"t": "Dunas e pôr do sol"
-},
-{
-"k": "texto",
-"t": "Dunas claras em volta da vila e o fim de tarde sobre a baía."
-},
-{
-"k": "texto",
-"t": "Festas da vila"
-},
-{
-"k": "texto",
-"t": "Regatas de canoas, os festejos de Santa Adelaide em agosto e o Carnaval na praia."
-},
-{
-"k": "texto",
-"t": "Dunas, apicuns e mangue na chegada a Bitupitá."
-},
-{
-"k": "texto",
-"t": "A enseada e o campo de dunas, vistos do alto."
-},
-{
-"k": "texto",
-"t": "No fim da praia"
-},
-{
-"k": "texto",
-"t": "A última praia do Ceará antes do Piauí. Uma ponta de duna deserta que avança sobre a baía onde o Timonha e outros quatro rios chegam ao mar, a mais de 400 km de Fortaleza."
-},
-{
-"k": "texto",
-"t": "Encontro das águas"
-},
-{
-"k": "texto",
-"t": "Rio e mar se misturam entre dunas, coqueiros e manguezal. Do outro lado da baía se vê Cajueiro da Praia, já no Piauí."
-},
-{
-"k": "texto",
-"t": "Sossego"
-},
-{
-"k": "texto",
-"t": "Praia desabitada, dentro da área de proteção do Delta do Parnaíba. Passeio fora do óbvio: o caminho muda com a maré e com os canais, então se vai com quem é da vila."
-},
-{
-"k": "texto",
-"t": "Santa Adelaide"
-},
-{
-"k": "texto",
-"t": "Bitupitá já se chamou Almas. No Pontal fica o túmulo de Adelaide Tahim, nascida em Belém, na Palestina, lembrada pela caridade e venerada pelos moradores como santa desde 1929. Em agosto a vila faz os seus festejos."
-},
-{
-"k": "texto",
-"t": "De barco"
-},
-{
-"k": "texto",
-"t": "Estuário do Timonha e Ubatuba"
-},
-{
-"k": "texto",
-"t": "Mangue e bancos de areia bem conservados, berçário do peixe-boi-marinho. Pescadores da região levam para ver, com sorte, peixe-boi, cavalo-marinho, tartarugas e aves."
-},
-{
-"k": "texto",
-"t": "Na frente da vila"
-},
-{
-"k": "texto",
-"t": "Currais de pesca"
-},
-{
-"k": "texto",
-"t": "Cercos de mourões que avançam mais de cinco milhas mar adentro. É deles que as canoas voltam com o peixe do dia."
-},
-{
-"k": "texto",
-"t": "Atrás da vila"
-},
-{
-"k": "texto",
-"t": "Lago Verde e rio da Chapada"
-},
-{
-"k": "texto",
-"t": "O Lago Verde do Venâncio e o rio da Chapada: lagoa, mangue e dunas para explorar sem pressa."
-},
-{
-"k": "texto",
-"t": "A 10 minutos"
-},
-{
-"k": "texto",
-"t": "Curimãs"
-},
-{
-"k": "texto",
-"t": "A praia vizinha e parada de quem faz downwind de kite. Vila de pescadores, praia larga e quase nenhum turismo."
-},
-{
-"k": "texto",
-"t": "Do outro lado do rio"
-},
-{
-"k": "texto",
-"t": "No Piauí: o Cajueiro Rei, com cerca de 8.800 m² de copa, um dos maiores cajueiros do mundo, e a base do ICMBio que cuida do peixe-boi-marinho."
-},
-{
-"k": "texto",
-"t": "Litoral do Piauí"
-},
-{
-"k": "texto",
-"t": "Vila de kitesurf conhecida no mundo todo, com pousadas, restaurantes e o passeio do cavalo-marinho pelo mangue."
-},
-{
-"k": "texto",
-"t": "No caminho de Jeri"
-},
-{
-"k": "texto",
-"t": "Camocim"
-},
-{
-"k": "texto",
-"t": "A Ilha do Amor, a lagoa de Tatajuba e a Barra dos Remédios, entre Bitupitá e Jericoacoara."
-},
-{
-"k": "texto",
-"t": "O roteiro"
-},
-{
-"k": "texto",
-"t": "Rota das Emoções"
-},
-{
-"k": "texto",
-"t": "Jericoacoara, Delta do Parnaíba e Lençóis Maranhenses na mesma viagem. Bitupitá fica no caminho, entre Camocim e Parnaíba."
-},
-{
-"k": "texto",
-"t": "O equilíbrio perfeito"
-},
-{
-"k": "texto",
-"t": "O espaço ideal para um projeto de vida, uma pousada de charme ou simplesmente para ver seu patrimônio crescer com frente mar livre."
-},
-{
-"k": "texto",
-"t": "Área total do levantamento"
-},
-{
-"k": "texto",
-"t": "Em dez lotes"
-},
-{
-"k": "texto",
-"t": "Rua interna e verde comum"
-},
-{
-"k": "texto",
-"t": "Lotes · 3.569 m²"
-},
-{
-"k": "texto",
-"t": "Rua interna e calçada · 1.217 m²"
-},
-{
-"k": "texto",
-"t": "Verde comum · 453 m²"
-},
-{
-"k": "texto",
-"t": "<1>Área urbana.</1> O terreno foi classificado como área urbana no Plano Diretor do município e a regularização fundiária está em processo."
-},
-{
-"k": "texto",
 "t": "Dez lotes,<1/>da rua até a areia"
 },
 {
 "k": "texto",
-"t": "Estudo de implantação sobre o levantamento planialtimétrico de 27/01/2026. As casas do croqui e da maquete são apenas representativas: sugestões de como ocupar cada lote, em três modelos. Na frente, guarderia de kite e deck com sombra."
+"t": "Dez lotes numa faixa que vai da rua de entrada até a praia. Rua interna, duas vagas por casa e, na frente, guarderia de kite e deck com sombra."
+},
+{
+"k": "texto",
+"t": "Vídeo conceito"
+},
+{
+"k": "texto",
+"t": "Sobrevoo: da rua de entrada até o mar"
+},
+{
+"k": "texto",
+"t": "Imagens ilustrativas, geradas por computador. Mostram a ideia da vila, não o projeto final."
+},
+{
+"k": "texto",
+"t": "Valores"
+},
+{
+"k": "texto",
+"t": "Tamanho e valor de cada lote"
+},
+{
+"k": "texto",
+"t": "Tabela de preços"
+},
+{
+"k": "texto",
+"t": "Lote"
+},
+{
+"k": "texto",
+"t": "Tamanho"
+},
+{
+"k": "texto",
+"t": "Valor"
+},
+{
+"k": "texto",
+"t": "* As casas do croqui e da maquete são apenas representativas, sugestões de implantação, e não estão incluídas no valor do lote. Valores sujeitos a alteração sem aviso prévio. Áreas calculadas sobre o levantamento, sujeitas a ajuste no projeto."
+},
+{
+"k": "texto",
+"t": "Consultar disponibilidade"
+},
+{
+"k": "texto",
+"t": "Casas · apenas sugestões"
+},
+{
+"k": "texto",
+"t": "Três modelos de casa: planta e interiores"
+},
+{
+"k": "texto",
+"t": "Representativas. As casas não fazem parte do lote nem do valor: cada comprador faz o próprio projeto."
+},
+{
+"k": "texto",
+"t": "Lotes 06, 08 e 10"
+},
+{
+"k": "texto",
+"t": "T60 · Térrea de 60 m²"
+},
+{
+"k": "texto",
+"t": "8,0 × 7,5 m · 60 m² + varanda de 16 m²"
+},
+{
+"k": "texto",
+"t": "Sala e cozinha abertas para a varanda"
+},
+{
+"k": "texto",
+"t": "Imagem ilustrativa"
+},
+{
+"k": "texto",
+"t": "Varanda com rede, de frente para o mar"
+},
+{
+"k": "texto",
+"t": "Planta e áreas"
+},
+{
+"k": "texto",
+"t": "Varanda"
+},
+{
+"k": "texto",
+"t": "Sala e cozinha"
+},
+{
+"k": "texto",
+"t": "Quarto 1"
+},
+{
+"k": "texto",
+"t": "Banho"
+},
+{
+"k": "texto",
+"t": "Quarto 2"
+},
+{
+"k": "texto",
+"t": "MAR"
+},
+{
+"k": "texto",
+"t": "Planta sugerida · mar no topo"
+},
+{
+"k": "texto",
+"t": "Circulação"
+},
+{
+"k": "texto",
+"t": "A mais estreita para o mar: tapa menos quem está atrás e deixa mais jardim. Sala e cozinha ocupam toda a frente e abrem 6 m de portas de correr para a varanda; atrás, dois quartos e um banho."
+},
+{
+"k": "texto",
+"t": "Lotes 03, 07 e 09"
+},
+{
+"k": "texto",
+"t": "T94 · Térrea de 94 m²"
+},
+{
+"k": "texto",
+"t": "12,5 × 7,5 m · 93,8 m² + varanda de 25 m²"
+},
+{
+"k": "texto",
+"t": "Sala, jantar e cozinha em um só ambiente"
+},
+{
+"k": "texto",
+"t": "Suíte abrindo para a varanda"
+},
+{
+"k": "texto",
+"t": "Suíte 1"
+},
+{
+"k": "texto",
+"t": "Closet"
+},
+{
+"k": "texto",
+"t": "Sala, jantar e cozinha"
+},
+{
+"k": "texto",
+"t": "Suíte 2"
+},
+{
+"k": "texto",
+"t": "Lavabo"
+},
+{
+"k": "texto",
+"t": "Closet da suíte 1"
+},
+{
+"k": "texto",
+"t": "Banho da suíte 1"
+},
+{
+"k": "texto",
+"t": "Banho da suíte 2"
+},
+{
+"k": "texto",
+"t": "Todos os ambientes de frente para o mar, só com piso térreo: duas suítes nas pontas, sala com jantar e cozinha em ilha no centro e um lavabo para as visitas."
+},
+{
+"k": "texto",
+"t": "Variações de mesma área: compacta de 10,5 × 9,0 m e em L com pátio de 12,5 × 9,5 m, que cabem nos lotes 06 a 10."
+},
+{
+"k": "texto",
+"t": "Lotes 01, 02, 04 e 05"
+},
+{
+"k": "texto",
+"t": "2A+T · Dois andares com terraço"
+},
+{
+"k": "texto",
+"t": "8,0 × 7,5 m por piso · 120 m² + terraço de 47 m²"
+},
+{
+"k": "texto",
+"t": "Suíte do 2º andar, com sacada"
+},
+{
+"k": "texto",
+"t": "Terraço com pergolado de palha"
+},
+{
+"k": "texto",
+"t": "Sala e jantar"
+},
+{
+"k": "texto",
+"t": "Cozinha"
+},
+{
+"k": "texto",
+"t": "sobe"
+},
+{
+"k": "texto",
+"t": "Entrada"
+},
+{
+"k": "texto",
+"t": "Guarda-kite"
+},
+{
+"k": "texto",
+"t": "Térreo"
+},
+{
+"k": "texto",
+"t": "Sacada"
+},
+{
+"k": "texto",
+"t": "ao terraço"
+},
+{
+"k": "texto",
+"t": "2º andar"
+},
+{
+"k": "texto",
+"t": "Terraço"
+},
+{
+"k": "texto",
+"t": "desce"
+},
+{
+"k": "texto",
+"t": "Pergolado de palha"
+},
+{
+"k": "texto",
+"t": "Ducha"
+},
+{
+"k": "texto",
+"t": "Bancada com pia"
+},
+{
+"k": "texto",
+"t": "Térreo · sala, jantar e cozinha"
+},
+{
+"k": "texto",
+"t": "Térreo · lavabo"
+},
+{
+"k": "texto",
+"t": "Térreo · varanda"
+},
+{
+"k": "texto",
+"t": "2º andar · suíte 1"
+},
+{
+"k": "texto",
+"t": "2º andar · closet e banho"
+},
+{
+"k": "texto",
+"t": "2º andar · suíte 2"
+},
+{
+"k": "texto",
+"t": "2º andar · sacada"
+},
+{
+"k": "texto",
+"t": "Para os lotes de trás e mais baixos. Embaixo, sala, jantar e cozinha integrados, lavabo e um canto para guardar o kite; em cima, duas suítes com closet e sacada; na cobertura, terraço com pergolado, ducha e bancada."
+},
+{
+"k": "texto",
+"t": "Só o segundo andar não basta: a vista frontal chega a 36% no máximo. Do terraço ela vai de 55% a 100%."
+},
+{
+"k": "texto",
+"t": "Térreo · sala e cozinha"
+},
+{
+"k": "texto",
+"t": "2º andar · 2 suítes"
+},
+{
+"k": "texto",
+"t": "8,0 m de frente para o mar × 7,5 m"
+},
+{
+"k": "texto",
+"t": "Plantas e imagens são sugestões de projeto, sem valor contratual. Os interiores são imagens ilustrativas geradas por computador, no estilo da Vila do Inglês, a casa da Terra Ventos no Preá; a paisagem foi simulada a partir de fotos reais do terreno, e a vista de cada casa depende do lote e do projeto."
 },
 {
 "k": "texto",
@@ -713,10 +513,6 @@
 },
 {
 "k": "texto",
-"t": "MAR"
-},
-{
-"k": "texto",
 "t": "retorno ø 12 m"
 },
 {
@@ -774,6 +570,10 @@
 {
 "k": "texto",
 "t": "<1></1>vista bloqueada"
+},
+{
+"k": "texto",
+"t": "Estudo de implantação sobre o levantamento planialtimétrico de 27/01/2026. As casas do croqui e da maquete são apenas representativas: sugestões de como ocupar cada lote, em três modelos. Na frente, guarderia de kite e deck com sombra."
 },
 {
 "k": "texto",
@@ -861,303 +661,87 @@
 },
 {
 "k": "texto",
-"t": "Vídeo conceito"
-},
-{
-"k": "texto",
-"t": "Sobrevoo: da rua de entrada até o mar"
-},
-{
-"k": "texto",
-"t": "Imagens ilustrativas, geradas por computador. Mostram a ideia da vila, não o projeto final."
-},
-{
-"k": "texto",
-"t": "Casas · apenas sugestões"
-},
-{
-"k": "texto",
-"t": "Três modelos de casa: planta e interiores"
-},
-{
-"k": "texto",
-"t": "Representativas. As casas não fazem parte do lote nem do valor: cada comprador faz o próprio projeto."
-},
-{
-"k": "texto",
-"t": "Lotes 06, 08 e 10"
-},
-{
-"k": "texto",
-"t": "T60 · Térrea de 60 m²"
-},
-{
-"k": "texto",
-"t": "8,0 × 7,5 m · 60 m² + varanda de 16 m²"
-},
-{
-"k": "texto",
-"t": "Varanda"
-},
-{
-"k": "texto",
-"t": "Sala e cozinha"
-},
-{
-"k": "texto",
-"t": "Quarto 1"
-},
-{
-"k": "texto",
-"t": "Banho"
-},
-{
-"k": "texto",
-"t": "Quarto 2"
-},
-{
-"k": "texto",
-"t": "Planta sugerida · mar no topo"
-},
-{
-"k": "texto",
-"t": "Sala e cozinha abertas para a varanda"
-},
-{
-"k": "texto",
-"t": "Imagem ilustrativa"
-},
-{
-"k": "texto",
-"t": "Varanda com rede, de frente para o mar"
-},
-{
-"k": "texto",
-"t": "Circulação"
-},
-{
-"k": "texto",
-"t": "A mais estreita para o mar: tapa menos quem está atrás e deixa mais jardim. Sala e cozinha ocupam toda a frente e abrem 6 m de portas de correr para a varanda; atrás, dois quartos e um banho."
-},
-{
-"k": "texto",
-"t": "Lotes 03, 07 e 09"
-},
-{
-"k": "texto",
-"t": "T94 · Térrea de 94 m²"
-},
-{
-"k": "texto",
-"t": "12,5 × 7,5 m · 93,8 m² + varanda de 25 m²"
-},
-{
-"k": "texto",
-"t": "Suíte 1"
-},
-{
-"k": "texto",
-"t": "Closet"
-},
-{
-"k": "texto",
-"t": "Sala, jantar e cozinha"
-},
-{
-"k": "texto",
-"t": "Suíte 2"
-},
-{
-"k": "texto",
-"t": "Lavabo"
-},
-{
-"k": "texto",
-"t": "Sala, jantar e cozinha em um só ambiente"
-},
-{
-"k": "texto",
-"t": "Suíte abrindo para a varanda"
-},
-{
-"k": "texto",
-"t": "Closet da suíte 1"
-},
-{
-"k": "texto",
-"t": "Banho da suíte 1"
-},
-{
-"k": "texto",
-"t": "Banho da suíte 2"
-},
-{
-"k": "texto",
-"t": "Todos os ambientes de frente para o mar, só com piso térreo: duas suítes nas pontas, sala com jantar e cozinha em ilha no centro e um lavabo para as visitas."
-},
-{
-"k": "texto",
-"t": "Variações de mesma área: compacta de 10,5 × 9,0 m e em L com pátio de 12,5 × 9,5 m, que cabem nos lotes 06 a 10."
-},
-{
-"k": "texto",
-"t": "Lotes 01, 02, 04 e 05"
-},
-{
-"k": "texto",
-"t": "2A+T · Dois andares com terraço"
-},
-{
-"k": "texto",
-"t": "8,0 × 7,5 m por piso · 120 m² + terraço de 47 m²"
-},
-{
-"k": "texto",
-"t": "Sala e jantar"
-},
-{
-"k": "texto",
-"t": "Cozinha"
-},
-{
-"k": "texto",
-"t": "sobe"
-},
-{
-"k": "texto",
-"t": "Entrada"
-},
-{
-"k": "texto",
-"t": "Guarda-kite"
-},
-{
-"k": "texto",
-"t": "Térreo"
-},
-{
-"k": "texto",
-"t": "Sacada"
-},
-{
-"k": "texto",
-"t": "ao terraço"
-},
-{
-"k": "texto",
-"t": "2º andar"
-},
-{
-"k": "texto",
-"t": "Terraço"
-},
-{
-"k": "texto",
-"t": "desce"
-},
-{
-"k": "texto",
-"t": "Pergolado de palha"
-},
-{
-"k": "texto",
-"t": "Ducha"
-},
-{
-"k": "texto",
-"t": "Bancada com pia"
-},
-{
-"k": "texto",
-"t": "Suíte do 2º andar, com sacada"
-},
-{
-"k": "texto",
-"t": "Terraço com pergolado de palha"
-},
-{
-"k": "texto",
-"t": "Térreo · sala, jantar e cozinha"
-},
-{
-"k": "texto",
-"t": "Térreo · lavabo"
-},
-{
-"k": "texto",
-"t": "Térreo · varanda"
-},
-{
-"k": "texto",
-"t": "2º andar · suíte 1"
-},
-{
-"k": "texto",
-"t": "2º andar · closet e banho"
-},
-{
-"k": "texto",
-"t": "2º andar · suíte 2"
-},
-{
-"k": "texto",
-"t": "2º andar · sacada"
-},
-{
-"k": "texto",
-"t": "Para os lotes de trás e mais baixos. Embaixo, sala, jantar e cozinha integrados, lavabo e um canto para guardar o kite; em cima, duas suítes com closet e sacada; na cobertura, terraço com pergolado, ducha e bancada."
-},
-{
-"k": "texto",
-"t": "Só o segundo andar não basta: a vista frontal chega a 36% no máximo. Do terraço ela vai de 55% a 100%."
-},
-{
-"k": "texto",
-"t": "Térreo · sala e cozinha"
-},
-{
-"k": "texto",
-"t": "2º andar · 2 suítes"
-},
-{
-"k": "texto",
-"t": "8,0 m de frente para o mar × 7,5 m"
-},
-{
-"k": "texto",
-"t": "Plantas e imagens são sugestões de projeto, sem valor contratual. Os interiores são imagens ilustrativas geradas por computador, no estilo da Vila do Inglês, a casa da Terra Ventos no Preá; a paisagem foi simulada a partir de fotos reais do terreno, e a vista de cada casa depende do lote e do projeto."
-},
-{
-"k": "texto",
-"t": "Tabela de preços"
-},
-{
-"k": "texto",
-"t": "Lote"
-},
-{
-"k": "texto",
-"t": "Tamanho"
-},
-{
-"k": "texto",
-"t": "Valor"
-},
-{
-"k": "texto",
-"t": "* As casas do croqui e da maquete são apenas representativas, sugestões de implantação, e não estão incluídas no valor do lote. Valores sujeitos a alteração sem aviso prévio. Áreas calculadas sobre o levantamento, sujeitas a ajuste no projeto."
-},
-{
-"k": "texto",
-"t": "Consultar disponibilidade"
-},
-{
-"k": "texto",
 "t": "Fechar"
 },
 {
 "k": "texto",
 "t": "Levantamento planialtimétrico · 27/01/2026 · Área 5.238,31 m² · Perímetro 406,63 m · SIRGAS 2000, fuso 24M"
+},
+{
+"k": "texto",
+"t": "O terreno"
+},
+{
+"k": "texto",
+"t": "O equilíbrio perfeito"
+},
+{
+"k": "texto",
+"t": "O espaço ideal para um projeto de vida, uma pousada de charme ou simplesmente para ver seu patrimônio crescer com frente mar livre."
+},
+{
+"k": "texto",
+"t": "Área total do levantamento"
+},
+{
+"k": "texto",
+"t": "Em dez lotes"
+},
+{
+"k": "texto",
+"t": "Rua interna e verde comum"
+},
+{
+"k": "texto",
+"t": "Lotes · 3.569 m²"
+},
+{
+"k": "texto",
+"t": "Rua interna e calçada · 1.217 m²"
+},
+{
+"k": "texto",
+"t": "Verde comum · 453 m²"
+},
+{
+"k": "texto",
+"t": "<1>Área urbana.</1> O terreno foi classificado como área urbana no Plano Diretor do município e a regularização fundiária está em processo."
+},
+{
+"k": "texto",
+"t": "Entrevista · 30 min"
+},
+{
+"k": "texto",
+"t": "Onde dá para construir em Bitupitá?"
+},
+{
+"k": "texto",
+"t": "Bernardo Carvalho Wertheim conversa com o geógrafo Marcus Vinicius Chagas da Silva, professor da UFC e consultor ambiental, sobre o novo Plano Diretor de Barroquinha e o zoneamento ambiental do litoral."
+},
+{
+"k": "texto",
+"t": "O que olhar antes de comprar um terreno"
+},
+{
+"k": "texto",
+"t": "O que muda com o novo Plano Diretor"
+},
+{
+"k": "texto",
+"t": "Onde se pode construir no litoral"
+},
+{
+"k": "texto",
+"t": "Como consultar o mapa do seu terreno"
+},
+{
+"k": "texto",
+"t": "Comprei o terreno. E agora?"
+},
+{
+"k": "texto",
+"t": "Toque para assistir aqui mesmo"
 },
 {
 "k": "texto",
@@ -1177,7 +761,7 @@
 },
 {
 "k": "texto",
-"t": "Kites na areia, vila ao fundo"
+"t": "Canoas ancoradas diante das casas"
 },
 {
 "k": "texto",
@@ -1217,15 +801,55 @@
 },
 {
 "k": "texto",
-"t": "veja de perto"
+"t": "Kite · foil · downwind"
 },
 {
 "k": "texto",
-"t": "Imagens reais de Bitupitá"
+"t": "Vento a favor,<1/>ao lado de Curimãs"
 },
 {
 "k": "texto",
-"t": "Toque para assistir aqui mesmo"
+"t": "Bitupitá é a praia ao lado de Curimãs, parada de quem faz downwind de kite pelo litoral oeste. Mesma costa, mesmo vento, e ainda quase ninguém."
+},
+{
+"k": "texto",
+"t": "Kites na praia de Bitupitá"
+},
+{
+"k": "texto",
+"t": "Kites na areia, vila ao fundo"
+},
+{
+"k": "texto",
+"t": "Seis meses de vento"
+},
+{
+"k": "texto",
+"t": "Constante, para kitesurf e foil."
+},
+{
+"k": "texto",
+"t": "Rota de downwind"
+},
+{
+"k": "texto",
+"t": "Curimãs, a 10 minutos, é parada de quem desce o litoral oeste de kite."
+},
+{
+"k": "texto",
+"t": "Guarderia na frente"
+},
+{
+"k": "texto",
+"t": "Guarderia de kite e deck com sombra na ponta da vila, de frente para a praia."
+},
+{
+"k": "texto",
+"t": "Praia larga"
+},
+{
+"k": "texto",
+"t": "Areia de sobra para montar e decolar, e quase ninguém na água."
 },
 {
 "k": "texto",
@@ -1269,6 +893,10 @@
 },
 {
 "k": "texto",
+"t": "Camocim"
+},
+{
+"k": "texto",
 "t": "Tatajuba"
 },
 {
@@ -1302,6 +930,474 @@
 {
 "k": "texto",
 "t": "ESQUEMA SEM ESCALA"
+},
+{
+"k": "texto",
+"t": "O destino · a 10 minutos de Curimãs"
+},
+{
+"k": "texto",
+"t": "Bitupitá ainda acorda com as canoas. Mar aberto, vento constante e uma praia inteira <1>sem pressa.</1> O litoral do Ceará como ele sempre foi."
+},
+{
+"k": "texto",
+"t": "Uma vila de pescadores de verdade: rede no varal, canoa na areia e o vento chegando todo dia à mesma hora."
+},
+{
+"k": "texto",
+"t": "Portão para a praia"
+},
+{
+"k": "texto",
+"t": "Duna e mar aberto"
+},
+{
+"k": "texto",
+"t": "O terreno em flor"
+},
+{
+"k": "texto",
+"t": "Do alto"
+},
+{
+"k": "texto",
+"t": "A vila, o vento<1/>e o mar"
+},
+{
+"k": "texto",
+"t": "Continue rolando. A costa passa de lado, como quem caminha pela praia."
+},
+{
+"k": "texto",
+"t": "A enseada"
+},
+{
+"k": "texto",
+"t": "Dunas, coqueiros e mar aberto"
+},
+{
+"k": "texto",
+"t": "A vila"
+},
+{
+"k": "texto",
+"t": "O vento"
+},
+{
+"k": "texto",
+"t": "Seis meses constantes para kite e foil"
+},
+{
+"k": "texto",
+"t": "A praia"
+},
+{
+"k": "texto",
+"t": "Areia larga, da vila até a arrebentação"
+},
+{
+"k": "texto",
+"t": "O caminho"
+},
+{
+"k": "texto",
+"t": "A estrada que chega à vila"
+},
+{
+"k": "texto",
+"t": "A região · o delta ao lado"
+},
+{
+"k": "texto",
+"t": "Onde os rios<1/>chegam ao mar"
+},
+{
+"k": "texto",
+"t": "Bitupitá faz parte da Área de Proteção Ambiental Delta do Parnaíba. No fim da praia, o estuário dos rios Timonha e Ubatuba abre um labirinto de mangue, bancos de areia e água calma. É por ele que passa a linha entre o Ceará e o Piauí."
+},
+{
+"k": "texto",
+"t": "Bitupitá"
+},
+{
+"k": "texto",
+"t": "O canal e os bancos de areia na maré baixa"
+},
+{
+"k": "texto",
+"t": "Cajueiro da Praia"
+},
+{
+"k": "texto",
+"t": "Sombra à beira-mar, no lado piauiense"
+},
+{
+"k": "texto",
+"t": "Barra Grande"
+},
+{
+"k": "texto",
+"t": "Água rasa e coqueiros na maré baixa"
+},
+{
+"k": "texto",
+"t": "Chaval"
+},
+{
+"k": "texto",
+"t": "Canoas no rio, junto ao mangue"
+},
+{
+"k": "texto",
+"t": "Delta do Parnaíba"
+},
+{
+"k": "texto",
+"t": "De barco entre os manguezais"
+},
+{
+"k": "texto",
+"t": "Fotos: Bitupitá, acervo Terra Ventos. Cajueiro da Praia, Barra Grande e Chaval, de Otávio Nogueira (<1>CC BY 2.0</1>). Delta do Parnaíba, de Chico Rasta/MTur. Imagens do Wikimedia Commons, recortadas."
+},
+{
+"k": "texto",
+"t": "O que fazer"
+},
+{
+"k": "texto",
+"t": "Muito além do kite"
+},
+{
+"k": "texto",
+"t": "O vento trouxe o kite, mas Bitupitá também é rio, mangue, pesca e festa. Nove programas para os dias sem prancha: toque para ver cada um."
+},
+{
+"k": "texto",
+"t": "Barco pelo estuário"
+},
+{
+"k": "texto",
+"t": "Com pescadores da região, entre mangue, bancos de areia e ilhas como a Grande Ilha e a Ilha das Cunhãs."
+},
+{
+"k": "texto",
+"t": "Peixe-boi-marinho"
+},
+{
+"k": "texto",
+"t": "O estuário é berçário da espécie. Há uma torre de observação na baía e a base do ICMBio em Cajueiro da Praia."
+},
+{
+"k": "texto",
+"t": "Mangue de canoa"
+},
+{
+"k": "texto",
+"t": "A maior área de mangue do Ceará fica ao lado da vila. Vai-se de canoa, com quem conhece os canais."
+},
+{
+"k": "texto",
+"t": "Cavalo-marinho"
+},
+{
+"k": "texto",
+"t": "O passeio clássico de Barra Grande, do outro lado do rio: os guias mostram o animal no mangue e o devolvem à água."
+},
+{
+"k": "texto",
+"t": "Peixe do dia"
+},
+{
+"k": "texto",
+"t": "Ver as canoas chegando com o peixe do dia e comer esse peixe ali mesmo, na vila."
+},
+{
+"k": "texto",
+"t": "Caminhada ao Pontal"
+},
+{
+"k": "texto",
+"t": "Até o Pontal das Almas e o túmulo de Santa Adelaide, com guia da vila e a maré certa."
+},
+{
+"k": "texto",
+"t": "Observação de aves"
+},
+{
+"k": "texto",
+"t": "Garças, maçaricos e outras aves costeiras, residentes e migratórias, nos bancos de areia e no mangue."
+},
+{
+"k": "texto",
+"t": "Dunas e pôr do sol"
+},
+{
+"k": "texto",
+"t": "Dunas claras em volta da vila e o fim de tarde sobre a baía."
+},
+{
+"k": "texto",
+"t": "Festas da vila"
+},
+{
+"k": "texto",
+"t": "Regatas de canoas, os festejos de Santa Adelaide em agosto e o Carnaval na praia."
+},
+{
+"k": "texto",
+"t": "No fim da praia"
+},
+{
+"k": "texto",
+"t": "Pontal das Almas"
+},
+{
+"k": "texto",
+"t": "Dunas, apicuns e mangue na chegada a Bitupitá."
+},
+{
+"k": "texto",
+"t": "A enseada e o campo de dunas, vistos do alto."
+},
+{
+"k": "texto",
+"t": "A última praia do Ceará antes do Piauí. Uma ponta de duna deserta que avança sobre a baía onde o Timonha e outros quatro rios chegam ao mar, a mais de 400 km de Fortaleza."
+},
+{
+"k": "texto",
+"t": "Encontro das águas"
+},
+{
+"k": "texto",
+"t": "Rio e mar se misturam entre dunas, coqueiros e manguezal. Do outro lado da baía se vê Cajueiro da Praia, já no Piauí."
+},
+{
+"k": "texto",
+"t": "Sossego"
+},
+{
+"k": "texto",
+"t": "Praia desabitada, dentro da área de proteção do Delta do Parnaíba. Passeio fora do óbvio: o caminho muda com a maré e com os canais, então se vai com quem é da vila."
+},
+{
+"k": "texto",
+"t": "Santa Adelaide"
+},
+{
+"k": "texto",
+"t": "Bitupitá já se chamou Almas. No Pontal fica o túmulo de Adelaide Tahim, nascida em Belém, na Palestina, lembrada pela caridade e venerada pelos moradores como santa desde 1929. Em agosto a vila faz os seus festejos."
+},
+{
+"k": "texto",
+"t": "Arredores"
+},
+{
+"k": "texto",
+"t": "Oito lugares por perto"
+},
+{
+"k": "texto",
+"t": "De barco"
+},
+{
+"k": "texto",
+"t": "Estuário do Timonha e Ubatuba"
+},
+{
+"k": "texto",
+"t": "Mangue e bancos de areia bem conservados, berçário do peixe-boi-marinho. Pescadores da região levam para ver, com sorte, peixe-boi, cavalo-marinho, tartarugas e aves."
+},
+{
+"k": "texto",
+"t": "Na frente da vila"
+},
+{
+"k": "texto",
+"t": "Praia de Bitupitá"
+},
+{
+"k": "texto",
+"t": "Faixa larga de areia e mar aberto diante dos lotes, com seis meses de vento constante para kite e foil."
+},
+{
+"k": "texto",
+"t": "Atrás da vila"
+},
+{
+"k": "texto",
+"t": "Lago Verde e rio da Chapada"
+},
+{
+"k": "texto",
+"t": "O Lago Verde do Venâncio e o rio da Chapada: lagoa, mangue e dunas para explorar sem pressa."
+},
+{
+"k": "texto",
+"t": "A 10 minutos"
+},
+{
+"k": "texto",
+"t": "Curimãs"
+},
+{
+"k": "texto",
+"t": "A praia vizinha e parada de quem faz downwind de kite. Vila de pescadores, praia larga e quase nenhum turismo."
+},
+{
+"k": "texto",
+"t": "Do outro lado do rio"
+},
+{
+"k": "texto",
+"t": "No Piauí: o Cajueiro Rei, com cerca de 8.800 m² de copa, um dos maiores cajueiros do mundo, e a base do ICMBio que cuida do peixe-boi-marinho."
+},
+{
+"k": "texto",
+"t": "Litoral do Piauí"
+},
+{
+"k": "texto",
+"t": "Vila de kitesurf conhecida no mundo todo, com pousadas, restaurantes e o passeio do cavalo-marinho pelo mangue."
+},
+{
+"k": "texto",
+"t": "No caminho de Jeri"
+},
+{
+"k": "texto",
+"t": "A Ilha do Amor, a lagoa de Tatajuba e a Barra dos Remédios, entre Bitupitá e Jericoacoara."
+},
+{
+"k": "texto",
+"t": "O roteiro"
+},
+{
+"k": "texto",
+"t": "Rota das Emoções"
+},
+{
+"k": "texto",
+"t": "Jericoacoara, Delta do Parnaíba e Lençóis Maranhenses na mesma viagem. Bitupitá fica no caminho, entre Camocim e Parnaíba."
+},
+{
+"k": "texto",
+"t": "Mapa"
+},
+{
+"k": "texto",
+"t": "O estuário e a divisa"
+},
+{
+"k": "texto",
+"t": "PIAUÍ"
+},
+{
+"k": "texto",
+"t": "CEARÁ"
+},
+{
+"k": "texto",
+"t": "a linha"
+},
+{
+"k": "texto",
+"t": "rios Timonha e Ubatuba"
+},
+{
+"k": "texto",
+"t": "rio da Chapada"
+},
+{
+"k": "texto",
+"t": "berçário do peixe-boi"
+},
+{
+"k": "texto",
+"t": "Bitupitá · você está aqui"
+},
+{
+"k": "texto",
+"t": "a última praia do Ceará"
+},
+{
+"k": "texto",
+"t": "Lago Verde do Venâncio"
+},
+{
+"k": "texto",
+"t": "Curimãs · 10 min →"
+},
+{
+"k": "texto",
+"t": "Cajueiro Rei · base do peixe-boi"
+},
+{
+"k": "texto",
+"t": "Pedras da Miquelina"
+},
+{
+"k": "texto",
+"t": "← Barra Grande"
+},
+{
+"k": "texto",
+"t": "kitesurf"
+},
+{
+"k": "texto",
+"t": "mangue"
+},
+{
+"k": "texto",
+"t": "Grande Ilha"
+},
+{
+"k": "texto",
+"t": "<1>← Deslize o mapa. </1>Mapa esquemático, sem escala. Bitupitá integra a APA Delta do Parnaíba (ICMBio)."
+},
+{
+"k": "texto",
+"t": "O nome"
+},
+{
+"k": "texto",
+"t": "La Linea<1>a linha</1>"
+},
+{
+"k": "texto",
+"t": "É aqui que o Ceará encontra o Piauí. Uma linha no mapa e, dos dois lados dela, o mesmo mar, o mesmo vento e um delta inteiro."
+},
+{
+"k": "texto",
+"t": "A divisa"
+},
+{
+"k": "texto",
+"t": "A última vila do litoral cearense. Do outro lado do rio já é Piauí."
+},
+{
+"k": "texto",
+"t": "O horizonte"
+},
+{
+"k": "texto",
+"t": "Mar aberto na frente e a linha do céu de ponta a ponta."
+},
+{
+"k": "texto",
+"t": "A maré"
+},
+{
+"k": "texto",
+"t": "Sobe e desce duas vezes por dia e redesenha a praia a cada vez."
+},
+{
+"k": "texto",
+"t": "Constante por seis meses: o mesmo que leva o kite de praia em praia."
+},
+{
+"k": "texto",
+"t": "Dez lotes pé na areia sobre essa linha. Um endereço para quem escolhe viver na fronteira das coisas boas."
 },
 {
 "k": "texto",
@@ -1393,111 +1489,107 @@
 },
 {
 "k": "atributo",
-"t": "Portão rústico de madeira abrindo para a praia, com canoas de pesca ancoradas no mar"
+"t": "Vídeo conceito: sobrevoo da vila La Linea, da rua de entrada até o deck da guarderia e o mar"
+},
+{
+"k": "whatsapp",
+"t": "Olá! Vim pelo site bitupita.com e quero consultar a disponibilidade dos lotes."
 },
 {
 "k": "atributo",
-"t": "Duna com vegetação nativa e o mar aberto logo à frente"
+"t": "Ampliar: Sala e cozinha abertas para a varanda"
 },
 {
 "k": "atributo",
-"t": "Vegetação do terreno em flor, com o mar e as canoas ao lado"
+"t": "Sala e cozinha abertas para a varanda · imagem ilustrativa"
 },
 {
 "k": "atributo",
-"t": "Bitupitá vista do alto"
+"t": "Interior ilustrativo da casa térrea de 60 metros quadrados: sala e cozinha integradas, telhado de telha aparente, piso de cimento queimado e portas de madeira abertas para a varanda com vista do mar"
 },
 {
 "k": "atributo",
-"t": "Galeria de fotos aéreas"
+"t": "Ampliar: Varanda com rede, de frente para o mar"
 },
 {
 "k": "atributo",
-"t": "Enseada de Bitupitá vista do alto, com dunas e coqueiros"
+"t": "Varanda com rede, de frente para o mar · imagem ilustrativa"
 },
 {
 "k": "atributo",
-"t": "Casas da vila e dezenas de canoas ancoradas no mar"
+"t": "Varanda ilustrativa com rede, telhado de telha aparente sobre troncos de madeira e vista da duna e do mar com canoas"
 },
 {
 "k": "atributo",
-"t": "Faixa larga de areia com kites pousados perto da água"
+"t": "Planta da casa térrea de 60 metros quadrados: sala e cozinha de frente para o mar com varanda, dois quartos e um banho atrás"
 },
 {
 "k": "atributo",
-"t": "Praia de Bitupitá vista do mar para a vila"
+"t": "Ampliar: Sala, jantar e cozinha em um só ambiente"
 },
 {
 "k": "atributo",
-"t": "Estrada asfaltada cruzando dunas e mangue em direção à vila"
+"t": "Sala, jantar e cozinha em um só ambiente · imagem ilustrativa"
 },
 {
 "k": "atributo",
-"t": "Ampliar: Bitupitá na maré baixa"
+"t": "Interior ilustrativo da casa térrea de 94 metros quadrados: ilha de cozinha, mesa de jantar sob luminárias de palha e sala aberta para a varanda com vista do mar"
 },
 {
 "k": "atributo",
-"t": "Bitupitá na maré baixa: o canal, os bancos de areia e o mar ao fundo"
+"t": "Ampliar: Suíte abrindo para a varanda"
 },
 {
 "k": "atributo",
-"t": "Canal de maré e bancos de areia em Bitupitá, vistos do alto"
+"t": "Suíte abrindo para a varanda · imagem ilustrativa"
 },
 {
 "k": "atributo",
-"t": "Ampliar: Cajueiro da Praia"
+"t": "Suíte ilustrativa com cama de casal, cabeceira de madeira de demolição e portas de madeira abertas para a varanda e o mar"
 },
 {
 "k": "atributo",
-"t": "Cajueiro da Praia, no Piauí, do outro lado da baía · foto: Otávio Nogueira, CC BY 2.0"
+"t": "Planta da casa térrea de 94 metros quadrados: duas suítes nas pontas e sala, jantar e cozinha no centro, todos de frente para o mar"
 },
 {
 "k": "atributo",
-"t": "Árvores de troncos retorcidos fazendo sombra sobre a areia, em Cajueiro da Praia"
+"t": "Ampliar: Suíte do 2º andar, com sacada"
 },
 {
 "k": "atributo",
-"t": "Ampliar: Barra Grande"
+"t": "Suíte do 2º andar, com sacada · imagem ilustrativa"
 },
 {
 "k": "atributo",
-"t": "Curral de pesca em Barra Grande, no Piauí · foto: Otávio Nogueira, CC BY 2.0"
+"t": "Suíte ilustrativa no segundo andar, com portas de madeira abertas para a sacada e vista do mar por cima do telhado da casa da frente"
 },
 {
 "k": "atributo",
-"t": "Curral de pesca de varas fincadas na água calma, em Barra Grande"
+"t": "Ampliar: Terraço com pergolado de palha"
 },
 {
 "k": "atributo",
-"t": "Ampliar: Chaval"
+"t": "Terraço com pergolado de palha · imagem ilustrativa"
 },
 {
 "k": "atributo",
-"t": "Canoas no rio, junto ao mangue, em Chaval, no Ceará · foto: Otávio Nogueira, CC BY 2.0"
+"t": "Terraço ilustrativo com pergolado de palha de carnaúba, sofá de alvenaria, rede, espreguiçadeiras e ducha, com vista ampla do mar"
 },
 {
 "k": "atributo",
-"t": "Canoas coloridas ancoradas no rio, com o mangue ao fundo, em Chaval"
+"t": "Planta do térreo do sobrado: sala, jantar e cozinha integrados, lavabo, guarda-kite e escada"
 },
 {
 "k": "atributo",
-"t": "Ampliar: Delta do Parnaíba"
+"t": "Planta do segundo andar do sobrado: duas suítes de frente para o mar, cada uma com closet e banho, e sacada"
 },
 {
 "k": "atributo",
-"t": "Barco entre os manguezais do Delta do Parnaíba, no Piauí · foto: Chico Rasta/MTur"
+"t": "Planta do terraço do sobrado: pergolado de palha com sofá e rede, espreguiçadeiras, ducha e bancada"
 },
 {
 "k": "atributo",
-"t": "Barco navegando um braço de rio entre manguezais no Delta do Parnaíba"
-},
-{
-"k": "atributo",
-"t": "Mapa esquemático do estuário: La Linea em Bitupitá, no lado cearense; Pontal das Almas na ponta da praia; a divisa com o Piauí passando pela foz dos rios Timonha e Ubatuba; Cajueiro da Praia e Barra Grande no lado piauiense; Curimãs a 10 minutos para leste"
-},
-{
-"k": "atributo",
-"t": "Divisão da área: 3.569 metros quadrados em lotes, 1.217 de rua interna com calçada e 453 de verde comum"
+"t": "Corte esquemático do sobrado: térreo com sala e cozinha, segundo andar com duas suítes e terraço na cobertura, com a altura dos olhos em cada nível"
 },
 {
 "k": "atributo",
@@ -1581,110 +1673,6 @@
 },
 {
 "k": "atributo",
-"t": "Vídeo conceito: sobrevoo da vila La Linea, da rua de entrada até o deck da guarderia e o mar"
-},
-{
-"k": "atributo",
-"t": "Planta da casa térrea de 60 metros quadrados: sala e cozinha de frente para o mar com varanda, dois quartos e um banho atrás"
-},
-{
-"k": "atributo",
-"t": "Ampliar: Sala e cozinha abertas para a varanda"
-},
-{
-"k": "atributo",
-"t": "Sala e cozinha abertas para a varanda · imagem ilustrativa"
-},
-{
-"k": "atributo",
-"t": "Interior ilustrativo da casa térrea de 60 metros quadrados: sala e cozinha integradas, telhado de telha aparente, piso de cimento queimado e portas de madeira abertas para a varanda com vista do mar"
-},
-{
-"k": "atributo",
-"t": "Ampliar: Varanda com rede, de frente para o mar"
-},
-{
-"k": "atributo",
-"t": "Varanda com rede, de frente para o mar · imagem ilustrativa"
-},
-{
-"k": "atributo",
-"t": "Varanda ilustrativa com rede, telhado de telha aparente sobre troncos de madeira e vista da duna e do mar com canoas"
-},
-{
-"k": "atributo",
-"t": "Planta da casa térrea de 94 metros quadrados: duas suítes nas pontas e sala, jantar e cozinha no centro, todos de frente para o mar"
-},
-{
-"k": "atributo",
-"t": "Ampliar: Sala, jantar e cozinha em um só ambiente"
-},
-{
-"k": "atributo",
-"t": "Sala, jantar e cozinha em um só ambiente · imagem ilustrativa"
-},
-{
-"k": "atributo",
-"t": "Interior ilustrativo da casa térrea de 94 metros quadrados: ilha de cozinha, mesa de jantar sob luminárias de palha e sala aberta para a varanda com vista do mar"
-},
-{
-"k": "atributo",
-"t": "Ampliar: Suíte abrindo para a varanda"
-},
-{
-"k": "atributo",
-"t": "Suíte abrindo para a varanda · imagem ilustrativa"
-},
-{
-"k": "atributo",
-"t": "Suíte ilustrativa com cama de casal, cabeceira de madeira de demolição e portas de madeira abertas para a varanda e o mar"
-},
-{
-"k": "atributo",
-"t": "Planta do térreo do sobrado: sala, jantar e cozinha integrados, lavabo, guarda-kite e escada"
-},
-{
-"k": "atributo",
-"t": "Planta do segundo andar do sobrado: duas suítes de frente para o mar, cada uma com closet e banho, e sacada"
-},
-{
-"k": "atributo",
-"t": "Planta do terraço do sobrado: pergolado de palha com sofá e rede, espreguiçadeiras, ducha e bancada"
-},
-{
-"k": "atributo",
-"t": "Ampliar: Suíte do 2º andar, com sacada"
-},
-{
-"k": "atributo",
-"t": "Suíte do 2º andar, com sacada · imagem ilustrativa"
-},
-{
-"k": "atributo",
-"t": "Suíte ilustrativa no segundo andar, com portas de madeira abertas para a sacada e vista do mar por cima do telhado da casa da frente"
-},
-{
-"k": "atributo",
-"t": "Ampliar: Terraço com pergolado de palha"
-},
-{
-"k": "atributo",
-"t": "Terraço com pergolado de palha · imagem ilustrativa"
-},
-{
-"k": "atributo",
-"t": "Terraço ilustrativo com pergolado de palha de carnaúba, sofá de alvenaria, rede, espreguiçadeiras e ducha, com vista ampla do mar"
-},
-{
-"k": "atributo",
-"t": "Corte esquemático do sobrado: térreo com sala e cozinha, segundo andar com duas suítes e terraço na cobertura, com a altura dos olhos em cada nível"
-},
-{
-"k": "whatsapp",
-"t": "Olá! Vim pelo site bitupita.com e quero consultar a disponibilidade dos lotes."
-},
-{
-"k": "atributo",
 "t": "Imagem ampliada"
 },
 {
@@ -1697,15 +1685,135 @@
 },
 {
 "k": "atributo",
+"t": "Divisão da área: 3.569 metros quadrados em lotes, 1.217 de rua interna com calçada e 453 de verde comum"
+},
+{
+"k": "atributo",
+"t": "Assistir à entrevista sobre onde construir em Bitupitá"
+},
+{
+"k": "atributo",
+"t": "Capa da entrevista: Plano Diretor de Barroquinha, onde dá para construir em Bitupitá, com Marcus Vinicius e Bernardo Wertheim"
+},
+{
+"k": "atributo",
+"t": "Casas da vila e dezenas de canoas ancoradas no mar"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Kites na praia de Bitupitá"
+},
+{
+"k": "atributo",
+"t": "Faixa larga de areia com kites pousados perto da água"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Kites na areia, vila ao fundo"
+},
+{
+"k": "atributo",
 "t": "Praia larga com kites na areia e a vila ao fundo"
 },
 {
 "k": "atributo",
-"t": "Assistir ao vídeo de Bitupitá no YouTube"
+"t": "Esquema do litoral, de leste para oeste: aeroporto de Jericoacoara a 2h30, Preá, Jericoacoara, Tatajuba, Camocim, Curimãs a 10 minutos, Bitupitá, e o aeroporto de Parnaíba a 1h45"
 },
 {
 "k": "atributo",
-"t": "Esquema do litoral, de leste para oeste: aeroporto de Jericoacoara a 2h30, Preá, Jericoacoara, Tatajuba, Camocim, Curimãs a 10 minutos, Bitupitá, e o aeroporto de Parnaíba a 1h45"
+"t": "Portão rústico de madeira abrindo para a praia, com canoas de pesca ancoradas no mar"
+},
+{
+"k": "atributo",
+"t": "Duna com vegetação nativa e o mar aberto logo à frente"
+},
+{
+"k": "atributo",
+"t": "Vegetação do terreno em flor, com o mar e as canoas ao lado"
+},
+{
+"k": "atributo",
+"t": "Bitupitá vista do alto"
+},
+{
+"k": "atributo",
+"t": "Galeria de fotos aéreas"
+},
+{
+"k": "atributo",
+"t": "Enseada de Bitupitá vista do alto, com dunas e coqueiros"
+},
+{
+"k": "atributo",
+"t": "Praia de Bitupitá vista do mar para a vila"
+},
+{
+"k": "atributo",
+"t": "Estrada asfaltada cruzando dunas e mangue em direção à vila"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Bitupitá na maré baixa"
+},
+{
+"k": "atributo",
+"t": "Bitupitá na maré baixa: o canal, os bancos de areia e o mar ao fundo"
+},
+{
+"k": "atributo",
+"t": "Canal de maré e bancos de areia em Bitupitá, vistos do alto"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Cajueiro da Praia"
+},
+{
+"k": "atributo",
+"t": "Cajueiro da Praia, no Piauí, do outro lado da baía · foto: Otávio Nogueira, CC BY 2.0"
+},
+{
+"k": "atributo",
+"t": "Árvores de troncos retorcidos fazendo sombra sobre a areia, em Cajueiro da Praia"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Barra Grande"
+},
+{
+"k": "atributo",
+"t": "Maré baixa em Barra Grande, no Piauí · foto: Otávio Nogueira, CC BY 2.0"
+},
+{
+"k": "atributo",
+"t": "Água rasa e transparente na maré baixa, com coqueiros ao fundo, em Barra Grande"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Chaval"
+},
+{
+"k": "atributo",
+"t": "Canoas no rio, junto ao mangue, em Chaval, no Ceará · foto: Otávio Nogueira, CC BY 2.0"
+},
+{
+"k": "atributo",
+"t": "Canoas coloridas ancoradas no rio, com o mangue ao fundo, em Chaval"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Delta do Parnaíba"
+},
+{
+"k": "atributo",
+"t": "Barco entre os manguezais do Delta do Parnaíba, no Piauí · foto: Chico Rasta/MTur"
+},
+{
+"k": "atributo",
+"t": "Barco navegando um braço de rio entre manguezais no Delta do Parnaíba"
+},
+{
+"k": "atributo",
+"t": "Mapa esquemático do estuário: La Linea em Bitupitá, no lado cearense; Pontal das Almas na ponta da praia; a divisa com o Piauí passando pela foz dos rios Timonha e Ubatuba; Cajueiro da Praia e Barra Grande no lado piauiense; Curimãs a 10 minutos para leste"
 },
 {
 "k": "atributo",
@@ -1757,6 +1865,6 @@
 },
 {
 "k": "script",
-"t": "Vídeo de Bitupitá"
+"t": "Entrevista: onde dá para construir em Bitupitá"
 }
 ]
