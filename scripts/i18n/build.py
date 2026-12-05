@@ -34,7 +34,7 @@ SCRIPT = [('lit', 'Dois andares com terraço'), ('lit', 'Térrea de 94 m²'), ('
           ('lit', 'Casa '), ('lit', 'térreo'), ('lit', '2º andar'), ('lit', 'terraço'), ('lit', ' · olho na cota '),
           ('sub', 'A vista 3D não carregou neste navegador. O croqui e a tabela trazem as mesmas medidas.'),
           ('sub', 'Este navegador não liberou gráficos 3D aqui. O croqui e a tabela acima trazem as mesmas medidas.'),
-          ('sub', 'Vídeo de Bitupitá')]
+          ('sub', 'Entrevista: onde dá para construir em Bitupitá')]
 # só números, unidades e símbolos: não precisa de tradutor, só de formato
 NUMERIC = re.compile(r'^[\d\s.,×x%+\-–·/()°ºª:~≈<>]*(?:(?:m²|m2|m|km|cm|min|h|R\$|US\$|ha)[\d\s.,×x%+\-–·/()°ºª:~≈<>]*)*$')
 
