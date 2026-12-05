@@ -48,6 +48,8 @@ Thumbs.db
 # Large video files (use Git LFS or external storage)
 *.MP4
 *.mp4
+# exceção: vídeo conceito exibido no site (10 MB)
+!public/assets/video/la-linea-sobrevoo.mp4
 public/video/*.MP4
 public/video/*.mp4
 
