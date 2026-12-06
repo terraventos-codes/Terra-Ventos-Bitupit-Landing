@@ -33,7 +33,7 @@
 },
 {
 "k": "texto",
-"t": "Apenas dez lotes · pé na areia"
+"t": "29 lotes · pé na areia"
 },
 {
 "k": "texto",
@@ -57,7 +57,7 @@
 },
 {
 "k": "texto",
-"t": "<1>A praia vizinha de Curimãs.</1> Dez lotes de frente para o mar numa vila de pescadores, a 10 minutos dali. Seu refúgio particular. Seu melhor investimento."
+"t": "<1>A praia vizinha de Curimãs.</1> 29 lotes numa vila pé na areia, ao lado de uma vila de pescadores, a 10 minutos dali. Seu refúgio particular. Seu melhor investimento."
 },
 {
 "k": "texto",
@@ -73,11 +73,11 @@
 },
 {
 "k": "texto",
-"t": "Dez lotes,<1/>da rua até a areia"
+"t": "29 lotes,<1/>da rua até a areia"
 },
 {
 "k": "texto",
-"t": "Dez lotes numa faixa que vai da rua de entrada até a praia. Rua interna, duas vagas por casa e, na frente, guarderia de kite, gramado para armar o kite e deck com sombra."
+"t": "Dois terrenos vizinhos, um só projeto: 29 lotes da rua de entrada até a praia. Os de trás são compactos, a partir de 250 m²; os da frente são maiores e mais exclusivos. Duas ruas internas em laço, duas vagas por casa e, na frente, guarderia de kite, gramado para armar o kite, deck com sombra e espaço wellness."
 },
 {
 "k": "texto",
@@ -89,7 +89,7 @@
 },
 {
 "k": "texto",
-"t": "Imagens ilustrativas, geradas por computador. Mostram a ideia da vila, não o projeto final."
+"t": "Sobrevoo da maquete 3D com os dois terrenos. Imagens ilustrativas: mostram a ideia da vila, não o projeto final."
 },
 {
 "k": "texto",
@@ -97,7 +97,7 @@
 },
 {
 "k": "texto",
-"t": "Medidas do terreno, dos lotes e da rua"
+"t": "Os dois terrenos, os lotes e as ruas"
 },
 {
 "k": "texto",
@@ -109,47 +109,7 @@
 },
 {
 "k": "texto",
-"t": "2 vagas"
-},
-{
-"k": "texto",
 "t": "2A+T"
-},
-{
-"k": "texto",
-"t": "piso 7,9"
-},
-{
-"k": "texto",
-"t": "piso 7,4"
-},
-{
-"k": "texto",
-"t": "T94"
-},
-{
-"k": "texto",
-"t": "piso 9,6"
-},
-{
-"k": "texto",
-"t": "piso 9,1"
-},
-{
-"k": "texto",
-"t": "piso 8,2"
-},
-{
-"k": "texto",
-"t": "T60"
-},
-{
-"k": "texto",
-"t": "piso 10,2"
-},
-{
-"k": "texto",
-"t": "piso 6,7"
 },
 {
 "k": "texto",
@@ -157,7 +117,83 @@
 },
 {
 "k": "texto",
-"t": "LOTE MASTER · <1>391,8 m²</1>"
+"t": "piso 6,8"
+},
+{
+"k": "texto",
+"t": "piso 7,1"
+},
+{
+"k": "texto",
+"t": "piso 8,8"
+},
+{
+"k": "texto",
+"t": "piso 10,2"
+},
+{
+"k": "texto",
+"t": "piso 9,6"
+},
+{
+"k": "texto",
+"t": "piso 7,8"
+},
+{
+"k": "texto",
+"t": "piso 7,4"
+},
+{
+"k": "texto",
+"t": "piso 9,8"
+},
+{
+"k": "texto",
+"t": "T94"
+},
+{
+"k": "texto",
+"t": "piso 6,9"
+},
+{
+"k": "texto",
+"t": "piso 6,1"
+},
+{
+"k": "texto",
+"t": "piso 7,5"
+},
+{
+"k": "texto",
+"t": "piso 5,8"
+},
+{
+"k": "texto",
+"t": "piso 6,7"
+},
+{
+"k": "texto",
+"t": "piso 8,7"
+},
+{
+"k": "texto",
+"t": "piso 6,2"
+},
+{
+"k": "texto",
+"t": "piso 6,0"
+},
+{
+"k": "texto",
+"t": "piso 7,6"
+},
+{
+"k": "texto",
+"t": "piso 10,1"
+},
+{
+"k": "texto",
+"t": "piso 6,5"
 },
 {
 "k": "texto",
@@ -165,51 +201,27 @@
 },
 {
 "k": "texto",
-"t": "P1 · 5,00"
+"t": "GRAMADO DO KITE"
 },
 {
 "k": "texto",
-"t": "P2 · 5,31"
+"t": "DECK"
 },
 {
 "k": "texto",
-"t": "P3 · 8,79"
+"t": "WELLNESS"
 },
 {
 "k": "texto",
-"t": "P4 · 9,07"
+"t": "spa · sauna"
 },
 {
 "k": "texto",
-"t": "P5 · 9,88"
+"t": "piscina"
 },
 {
 "k": "texto",
-"t": "P6 · 3,35"
-},
-{
-"k": "texto",
-"t": "P7 · 2,95"
-},
-{
-"k": "texto",
-"t": "P8 · 8,72"
-},
-{
-"k": "texto",
-"t": "P9 · 8,40"
-},
-{
-"k": "texto",
-"t": "P10 · 8,19"
-},
-{
-"k": "texto",
-"t": "PISTA 6,00 m · MÃO DUPLA"
-},
-{
-"k": "texto",
-"t": "calçada 1,20 m"
+"t": "deck de yoga"
 },
 {
 "k": "texto",
@@ -217,7 +229,7 @@
 },
 {
 "k": "texto",
-"t": "PRAIA DE BITUPITÁ"
+"t": "PRAIA"
 },
 {
 "k": "texto",
@@ -225,27 +237,23 @@
 },
 {
 "k": "texto",
-"t": "retorno em T"
+"t": "TERRENO BERNARDO · 5.238 m²"
 },
 {
 "k": "texto",
-"t": "kite"
+"t": "TERRENO FUJITA · 7.157 m²"
 },
 {
 "k": "texto",
-"t": "gramado"
+"t": "ENTRADA"
 },
 {
 "k": "texto",
-"t": "frente mar"
+"t": "RUA 1 · 8 m"
 },
 {
 "k": "texto",
-"t": "deck 7,8 × 11,0"
-},
-{
-"k": "texto",
-"t": "entrada · pista 6,00 m"
+"t": "RUA 2 · 7 m"
 },
 {
 "k": "texto",
@@ -253,15 +261,15 @@
 },
 {
 "k": "texto",
-"t": "ÁREA 5.238,31 m² · PERÍMETRO 406,63 m · levantamento planialtimétrico de 27/01/2026 · SIRGAS 2000, fuso 24M"
+"t": "ÁREA TOTAL 12.394,5 m² · terreno Bernardo 5.237,9 m² (levantamento de 27/01/2026) + terreno Fujita 7.156,7 m² (KMZ do proprietário)"
 },
 {
 "k": "texto",
-"t": "Medidas em metros. Pn · cota = vértice do levantamento e sua cota. Curvas de nível a cada 1 m. Dentro de cada casa: profundidade × largura e cota do piso."
+"t": "Lotes 8.813,9 m² · ruas e praça 2.464,6 m² · verde e áreas de lazer 1.115,9 m². Estudo preliminar: medidas aproximadas, sujeitas a projeto e aprovação."
 },
 {
 "k": "texto",
-"t": "<1></1>T60 e T94 · casas térreas de 60 e 94 m²"
+"t": "<1></1>T94 · casa térrea de 94 m² (lotes da frente)"
 },
 {
 "k": "texto",
@@ -270,6 +278,10 @@
 {
 "k": "texto",
 "t": "<1></1>guarderia de kite"
+},
+{
+"k": "texto",
+"t": "<1></1>wellness: spa, sauna, piscina e deck de yoga"
 },
 {
 "k": "texto",
@@ -285,11 +297,11 @@
 },
 {
 "k": "texto",
-"t": "<1></1>pista de 6,00 m, mão dupla"
+"t": "<1></1>rua 1 com 8 m e rua 2 com 7 m, em laço"
 },
 {
 "k": "texto",
-"t": "<1></1>retorno em T, piso de concregrama"
+"t": "<1></1>praça de retorno, piso de concregrama"
 },
 {
 "k": "texto",
@@ -305,7 +317,7 @@
 },
 {
 "k": "texto",
-"t": "Estudo de implantação sobre o levantamento planialtimétrico de 27/01/2026. As casas do croqui e da maquete são apenas representativas: sugestões de como ocupar cada lote, em três modelos. Na frente, guarderia de kite, gramado para armar o kite e deck com sombra. A rua termina num retorno em T, encostado no lote 10, e deixa a frente livre."
+"t": "Estudo de implantação sobre o levantamento de 27/01/2026 (terreno Bernardo) e o KMZ do terreno vizinho (Fujita). As casas do croqui e da maquete são apenas representativas: sugestões de como ocupar cada lote. Os lotes de trás são menores e recebem casas de dois andares com terraço; os da frente são maiores e recebem casas térreas, para não tirar a vista de quem está atrás. Na frente, guarderia de kite, gramado para armar o kite, deck com sombra e um espaço wellness com spa, sauna, piscina e deck de yoga."
 },
 {
 "k": "texto",
@@ -313,7 +325,7 @@
 },
 {
 "k": "texto",
-"t": "O relevo real, com as casas e a rua"
+"t": "Os dois terrenos em 3D, com as casas e as ruas"
 },
 {
 "k": "texto",
@@ -349,7 +361,7 @@
 },
 {
 "k": "texto",
-"t": "casa 03 · térreo"
+"t": "casa 03 · terraço"
 },
 {
 "k": "texto",
@@ -361,23 +373,99 @@
 },
 {
 "k": "texto",
-"t": "casa 06 · térreo"
+"t": "casa 06 · terraço"
 },
 {
 "k": "texto",
-"t": "casa 07 · térreo"
+"t": "casa 07 · terraço"
 },
 {
 "k": "texto",
-"t": "casa 08 · térreo"
+"t": "casa 08 · terraço"
 },
 {
 "k": "texto",
-"t": "casa 09 · térreo"
+"t": "casa 09 · terraço"
 },
 {
 "k": "texto",
-"t": "casa 10 · térreo"
+"t": "casa 10 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 11 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 12 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 13 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 14 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 15 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 16 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 17 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 18 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 19 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 20 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 21 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 22 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 23 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 24 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 25 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 26 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 27 · terraço"
+},
+{
+"k": "texto",
+"t": "casa 28 · térreo"
+},
+{
+"k": "texto",
+"t": "casa 29 · térreo"
 },
 {
 "k": "texto",
@@ -385,7 +473,7 @@
 },
 {
 "k": "texto",
-"t": "Estudo preliminar. Divisas, áreas e cotas vêm do levantamento; lotes, rua, casas, vagas e piscinas são simulação e dependem de projeto e aprovação. A vista não considera vizinhos nem vegetação."
+"t": "Estudo preliminar. No terreno Bernardo, divisas e cotas vêm do levantamento; no terreno Fujita, as divisas vêm do KMZ e o relevo foi estimado. Lotes, ruas, casas, vagas e piscinas são simulação e dependem de projeto e aprovação. A vista não considera vizinhos nem vegetação."
 },
 {
 "k": "texto",
@@ -417,7 +505,7 @@
 },
 {
 "k": "texto",
-"t": "10<1>Lote Master</1><2></2>"
+"t": "14<1>Lote Master</1><2></2>"
 },
 {
 "k": "texto",
@@ -441,7 +529,7 @@
 },
 {
 "k": "texto",
-"t": "Lotes 06, 08 e 10"
+"t": "Cabe em qualquer lote"
 },
 {
 "k": "texto",
@@ -501,7 +589,7 @@
 },
 {
 "k": "texto",
-"t": "Lotes 03, 07 e 09"
+"t": "Lotes 11 a 14, 20, 21, 28 e 29"
 },
 {
 "k": "texto",
@@ -557,11 +645,11 @@
 },
 {
 "k": "texto",
-"t": "Variações de mesma área: compacta de 10,5 × 9,0 m e em L com pátio de 12,5 × 9,5 m, que cabem nos lotes 06 a 10."
+"t": "Variações de mesma área: compacta de 10,5 × 9,0 m e em L com pátio de 12,5 × 9,5 m, que cabem nos lotes da frente."
 },
 {
 "k": "texto",
-"t": "Lotes 01, 02, 04 e 05"
+"t": "Lotes 01 a 10, 15 a 19 e 22 a 27"
 },
 {
 "k": "texto",
@@ -709,27 +797,27 @@
 },
 {
 "k": "texto",
-"t": "Área total do levantamento"
+"t": "Área total dos dois terrenos"
 },
 {
 "k": "texto",
-"t": "Em dez lotes"
+"t": "Em 29 lotes"
 },
 {
 "k": "texto",
-"t": "Rua interna e verde comum"
+"t": "Ruas, verde e clube de praia"
 },
 {
 "k": "texto",
-"t": "Lotes · 3.569 m²"
+"t": "Lotes · 8.814 m²"
 },
 {
 "k": "texto",
-"t": "Rua interna e calçada · 1.217 m²"
+"t": "Ruas e calçadas · 2.465 m²"
 },
 {
 "k": "texto",
-"t": "Verde comum · 453 m²"
+"t": "Verde, clube e wellness · 1.116 m²"
 },
 {
 "k": "texto",
@@ -741,7 +829,7 @@
 },
 {
 "k": "texto",
-"t": "No novo zoneamento de Barroquinha, <1>99,9% do terreno</1> fica em <2>Área Urbana Consolidada</2>, dentro da Zona de Uso Predominantemente Urbano do Distrito de Bitupitá."
+"t": "No novo zoneamento de Barroquinha, <1>os dois terrenos</1> ficam em <2>Área Urbana Consolidada</2> (99,9% e 99,3%), dentro da Zona de Uso Predominantemente Urbano do Distrito de Bitupitá."
 },
 {
 "k": "texto",
@@ -749,7 +837,7 @@
 },
 {
 "k": "texto",
-"t": "Lote mínimo de 125 m², então os dez lotes atendem com folga"
+"t": "Lote mínimo de 125 m², então os 29 lotes atendem com folga"
 },
 {
 "k": "texto",
@@ -861,7 +949,7 @@
 },
 {
 "k": "texto",
-"t": "Apenas 10 lotes, projeto exclusivo"
+"t": "29 lotes com clube de praia e espaço wellness"
 },
 {
 "k": "texto",
@@ -1513,7 +1601,7 @@
 },
 {
 "k": "meta",
-"t": "Ceará Natural West Curimãs / Bitupitá. Dez lotes de frente para o mar numa vila de pescadores. Seu melhor investimento, seu estilo de vida."
+"t": "Ceará Natural West Curimãs / Bitupitá. 29 lotes numa vila pé na areia, com clube de praia e espaço wellness. Seu melhor investimento, seu estilo de vida."
 },
 {
 "k": "meta",
@@ -1553,7 +1641,7 @@
 },
 {
 "k": "atributo",
-"t": "Vídeo conceito: sobrevoo da vila La Linea, da rua de entrada até o deck da guarderia e o mar"
+"t": "Vídeo conceito: sobrevoo da maquete 3D do La Linea com os dois terrenos, da rua de entrada até o clube de praia, o espaço wellness e o mar"
 },
 {
 "k": "atributo",
@@ -1573,47 +1661,123 @@
 },
 {
 "k": "atributo",
-"t": "Croqui 2D cotado: divisas com medidas do levantamento, dez lotes com a medida de cada lado, rua interna de mão dupla, casas, vagas e piscinas. Praia à direita."
+"t": "Croqui 2D do La Linea com os dois terrenos: 29 lotes, duas ruas internas em laço, casas sugeridas, vagas, piscinas e, na frente, guarderia de kite, gramado, deck e espaço wellness. Praia à direita."
 },
 {
 "k": "atributo",
-"t": "Lote 1, 322,0 metros quadrados"
+"t": "Lote 1, 250,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 2, 329,0 metros quadrados"
+"t": "Lote 2, 250,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 3, 337,0 metros quadrados"
+"t": "Lote 3, 250,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 4, 345,0 metros quadrados"
+"t": "Lote 4, 250,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 5, 353,0 metros quadrados"
+"t": "Lote 5, 250,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 6, 361,0 metros quadrados"
+"t": "Lote 6, 250,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 7, 369,0 metros quadrados"
+"t": "Lote 7, 250,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 8, 377,0 metros quadrados"
+"t": "Lote 8, 290,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 9, 384,0 metros quadrados"
+"t": "Lote 9, 290,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 10, 391,8 metros quadrados"
+"t": "Lote 10, 290,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 11, 290,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 12, 340,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 13, 360,8 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 14, 714,1 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 15, 255,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 16, 255,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 17, 255,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 18, 255,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 19, 290,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 20, 290,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 21, 283,7 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 22, 402,4 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 23, 255,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 24, 255,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 25, 255,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 26, 255,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 27, 300,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 28, 300,0 metros quadrados"
+},
+{
+"k": "atributo",
+"t": "Lote 29, 582,9 metros quadrados"
 },
 {
 "k": "atributo",
@@ -1633,7 +1797,7 @@
 },
 {
 "k": "atributo",
-"t": "Maquete 3D do terreno com relevo, dez casas, rua interna, vagas e mar ao fundo. Arraste para girar."
+"t": "Maquete 3D dos dois terrenos com relevo, 29 casas sugeridas, duas ruas internas, vagas, clube de praia, espaço wellness e mar ao fundo. Arraste para girar."
 },
 {
 "k": "whatsapp",
@@ -1749,7 +1913,7 @@
 },
 {
 "k": "atributo",
-"t": "Divisão da área: 3.569 metros quadrados em lotes, 1.217 de rua interna com calçada e 453 de verde comum"
+"t": "Divisão da área: 8.814 metros quadrados em lotes, 2.465 de ruas com calçada e 1.116 de verde, clube de praia e wellness"
 },
 {
 "k": "atributo",
