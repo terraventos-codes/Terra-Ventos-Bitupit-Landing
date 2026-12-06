@@ -1291,6 +1291,20 @@ dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transfo
 .terreno .legenda{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-top:10px;font-size:14px;color:#C9BFAE}
 .terreno .urbana{margin-top:clamp(28px,4vw,44px);max-width:62ch;padding:16px 20px;border:1px solid rgba(239,231,218,.34);border-left:3px solid var(--palha);font-size:16px;color:#DCD2C1}
 .terreno .urbana b{font-weight:500;color:var(--palha-clara);letter-spacing:.04em}
+.terreno .zon{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(22px,3.5vw,44px);align-items:start;padding:clamp(18px,2.6vw,28px);border:1px solid rgba(239,231,218,.34);border-left:3px solid var(--palha);background:rgba(20,16,12,.28)}
+.terreno .zon .tag{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--palha-clara);margin-bottom:10px}
+.terreno .zon h3{font-weight:400;font-size:clamp(22px,2.4vw,30px);line-height:1.2;margin:0 0 12px;color:#F4EDE1}
+.terreno .zon p{font-size:16px;color:#DCD2C1;margin:0 0 14px;max-width:none}
+.terreno .zon p b{font-weight:500;color:var(--palha-clara)}
+.terreno .zon ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:9px}
+.terreno .zon li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#E7DECF;line-height:1.45}
+.terreno .zon li .ico{flex:0 0 20px;width:20px;height:20px;margin-top:2px;fill:none;stroke:var(--palha-clara);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.terreno .zon small{display:block;font-size:12.5px;color:#B9AE9C;line-height:1.5}
+.terreno .zon figure{margin:0}
+.terreno .zon figure a{display:block;border:1px solid rgba(239,231,218,.25)}
+.terreno .zon figure img{display:block;width:100%;height:auto}
+.terreno .zon figcaption{font-size:12.5px;color:#B9AE9C;margin-top:8px;line-height:1.45}
+@media (max-width:900px){.terreno .zon{grid-template-columns:1fr}}
 .terreno .kite{position:absolute;right:clamp(8px,6vw,110px);top:clamp(30px,6vw,90px);width:clamp(80px,11vw,170px);color:var(--palha-clara);opacity:.8}
 @media (max-width:720px){.terreno .numeros{grid-template-columns:1fr;gap:28px}.terreno .legenda{flex-direction:column;gap:2px}}
 </style>
@@ -1308,7 +1322,25 @@ dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transfo
     </div>
     <div class="barra rv" role="img" aria-label="Divisão da área: 3.569 metros quadrados em lotes, 1.217 de rua interna com calçada e 453 de verde comum"><i class="c"></i><i class="r"></i><i class="v"></i></div>
     <div class="legenda"><span>Lotes · 3.569 m²</span><span>Rua interna e calçada · 1.217 m²</span><span>Verde comum · 453 m²</span></div>
-    <p class="urbana rv"><b>Área urbana.</b> O terreno foi classificado como área urbana no Plano Diretor do município e a regularização fundiária está em processo.</p>
+    <div class="zon rv" id="zoneamento">
+      <div>
+        <span class="tag">Zoneamento · dez/2026</span>
+        <h3>Área urbana consolidada, com a praia preservada à frente</h3>
+        <p>No novo zoneamento de Barroquinha, <b>99,9% do terreno</b> fica em <b>Área Urbana Consolidada</b>, dentro da Zona de Uso Predominantemente Urbano do Distrito de Bitupitá.</p>
+        <ul>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-cidade"/></svg>Microzona SPDU Especial, a de maior potencial de ocupação do distrito</li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-lotes"/></svg>Lote mínimo de 125 m², então os dez lotes atendem com folga</li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-alta"/></svg>Casas residenciais com ocupação de até 90% do lote e até 4 pavimentos</li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-horizonte"/></svg>Dunas e faixa de praia entre os lotes e o mar são áreas preservadas: ninguém constrói na frente, e a vista fica livre</li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-doc"/></svg>Regularização fundiária em processo</li>
+        </ul>
+        <small>Dados das minutas do novo Plano Diretor de Barroquinha (Lei de Uso e Ocupação do Solo e Zoneamento Ecológico-Econômico), em tramitação na Câmara Municipal. Os índices valem após a aprovação.</small>
+      </div>
+      <figure>
+        <a href="assets/zoneamento-municipal-completo.jpg" target="_blank" rel="noopener"><img src="assets/zoneamento-municipal-m.webp" srcset="assets/zoneamento-municipal-m.webp 800w, assets/zoneamento-municipal.webp 1200w" sizes="(max-width:900px) 100vw, 45vw" alt="Mapa de satélite com o terreno em amarelo dentro da área urbana consolidada, em rosa, e as dunas e a faixa de praia preservadas entre o terreno e o mar" width="1200" height="1200" loading="lazy"></a>
+        <figcaption>O terreno (amarelo) sobre o zoneamento municipal. Toque para ver o mapa com a legenda.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -1402,7 +1434,7 @@ dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transfo
     <ul class="rv">
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-sol"/></svg>Acesso direto à praia e entrada segura pela rua</li>
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-doc"/></svg>Documentação revisada</li>
-      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-cidade"/></svg>Área classificada como urbana no Plano Diretor</li>
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-cidade"/></svg>Área urbana consolidada no novo zoneamento municipal</li>
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-vento"/></svg>6 meses de vento constante para kitesurf e foil</li>
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-chave"/></svg>Compra direta com o proprietário</li>
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-etiqueta"/></svg>Valor do m² abaixo do mercado</li>

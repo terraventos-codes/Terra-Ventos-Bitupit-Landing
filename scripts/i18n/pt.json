@@ -733,7 +733,43 @@
 },
 {
 "k": "texto",
-"t": "<1>Área urbana.</1> O terreno foi classificado como área urbana no Plano Diretor do município e a regularização fundiária está em processo."
+"t": "Zoneamento · dez/2026"
+},
+{
+"k": "texto",
+"t": "Área urbana consolidada, com a praia preservada à frente"
+},
+{
+"k": "texto",
+"t": "No novo zoneamento de Barroquinha, <1>99,9% do terreno</1> fica em <2>Área Urbana Consolidada</2>, dentro da Zona de Uso Predominantemente Urbano do Distrito de Bitupitá."
+},
+{
+"k": "texto",
+"t": "Microzona SPDU Especial, a de maior potencial de ocupação do distrito"
+},
+{
+"k": "texto",
+"t": "Lote mínimo de 125 m², então os dez lotes atendem com folga"
+},
+{
+"k": "texto",
+"t": "Casas residenciais com ocupação de até 90% do lote e até 4 pavimentos"
+},
+{
+"k": "texto",
+"t": "Dunas e faixa de praia entre os lotes e o mar são áreas preservadas: ninguém constrói na frente, e a vista fica livre"
+},
+{
+"k": "texto",
+"t": "Regularização fundiária em processo"
+},
+{
+"k": "texto",
+"t": "Dados das minutas do novo Plano Diretor de Barroquinha (Lei de Uso e Ocupação do Solo e Zoneamento Ecológico-Econômico), em tramitação na Câmara Municipal. Os índices valem após a aprovação."
+},
+{
+"k": "texto",
+"t": "O terreno (amarelo) sobre o zoneamento municipal. Toque para ver o mapa com a legenda."
 },
 {
 "k": "texto",
@@ -801,7 +837,7 @@
 },
 {
 "k": "texto",
-"t": "Área classificada como urbana no Plano Diretor"
+"t": "Área urbana consolidada no novo zoneamento municipal"
 },
 {
 "k": "texto",
@@ -1714,6 +1750,10 @@
 {
 "k": "atributo",
 "t": "Divisão da área: 3.569 metros quadrados em lotes, 1.217 de rua interna com calçada e 453 de verde comum"
+},
+{
+"k": "atributo",
+"t": "Mapa de satélite com o terreno em amarelo dentro da área urbana consolidada, em rosa, e as dunas e a faixa de praia preservadas entre o terreno e o mar"
 },
 {
 "k": "atributo",
