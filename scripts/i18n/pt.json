@@ -13,15 +13,15 @@
 },
 {
 "k": "texto",
+"t": "Localização"
+},
+{
+"k": "texto",
 "t": "Valorização"
 },
 {
 "k": "texto",
 "t": "Kite"
-},
-{
-"k": "texto",
-"t": "Localização"
 },
 {
 "k": "texto",
@@ -777,6 +777,86 @@
 },
 {
 "k": "texto",
+"t": "Vizinha<1/>de Curimãs"
+},
+{
+"k": "texto",
+"t": "Pouca gente conhece Bitupitá pelo nome, mas quase todo kitesurfista conhece a vizinha: Curimãs fica a 10 minutos. As duas estão em Barroquinha, no fim da rota dos ventos, a apenas 2h30 do aeroporto de Jericoacoara e a 1h45 de Parnaíba."
+},
+{
+"k": "texto",
+"t": "2°53'17.7\"S · 41°16'05.0\"W"
+},
+{
+"k": "texto",
+"t": "Ver no Google Maps"
+},
+{
+"k": "texto",
+"t": "de Curimãs, a praia vizinha"
+},
+{
+"k": "texto",
+"t": "do aeroporto de Jericoacoara"
+},
+{
+"k": "texto",
+"t": "de Parnaíba"
+},
+{
+"k": "texto",
+"t": "BITUPITÁ"
+},
+{
+"k": "texto",
+"t": "você está aqui"
+},
+{
+"k": "texto",
+"t": "CURIMÃS"
+},
+{
+"k": "texto",
+"t": "Camocim"
+},
+{
+"k": "texto",
+"t": "Tatajuba"
+},
+{
+"k": "texto",
+"t": "Jericoacoara"
+},
+{
+"k": "texto",
+"t": "Preá"
+},
+{
+"k": "texto",
+"t": "Aeroporto de Jericoacoara"
+},
+{
+"k": "texto",
+"t": "2h30 até o aeroporto"
+},
+{
+"k": "texto",
+"t": "Parnaíba"
+},
+{
+"k": "texto",
+"t": "← PIAUÍ"
+},
+{
+"k": "texto",
+"t": "FORTALEZA →"
+},
+{
+"k": "texto",
+"t": "ESQUEMA SEM ESCALA"
+},
+{
+"k": "texto",
 "t": "O terreno"
 },
 {
@@ -1078,86 +1158,6 @@
 {
 "k": "texto",
 "t": "Previsão do <1>Windguru</1> para Curimãs, a praia vizinha. Atualiza sozinha."
-},
-{
-"k": "texto",
-"t": "Vizinha<1/>de Curimãs"
-},
-{
-"k": "texto",
-"t": "Pouca gente conhece Bitupitá pelo nome, mas quase todo kitesurfista conhece a vizinha: Curimãs fica a 10 minutos. As duas estão em Barroquinha, no fim da rota dos ventos, a apenas 2h30 do aeroporto de Jericoacoara e a 1h45 de Parnaíba."
-},
-{
-"k": "texto",
-"t": "2°53'17.7\"S · 41°16'05.0\"W"
-},
-{
-"k": "texto",
-"t": "Ver no Google Maps"
-},
-{
-"k": "texto",
-"t": "de Curimãs, a praia vizinha"
-},
-{
-"k": "texto",
-"t": "do aeroporto de Jericoacoara"
-},
-{
-"k": "texto",
-"t": "de Parnaíba"
-},
-{
-"k": "texto",
-"t": "BITUPITÁ"
-},
-{
-"k": "texto",
-"t": "você está aqui"
-},
-{
-"k": "texto",
-"t": "CURIMÃS"
-},
-{
-"k": "texto",
-"t": "Camocim"
-},
-{
-"k": "texto",
-"t": "Tatajuba"
-},
-{
-"k": "texto",
-"t": "Jericoacoara"
-},
-{
-"k": "texto",
-"t": "Preá"
-},
-{
-"k": "texto",
-"t": "Aeroporto de Jericoacoara"
-},
-{
-"k": "texto",
-"t": "2h30 até o aeroporto"
-},
-{
-"k": "texto",
-"t": "Parnaíba"
-},
-{
-"k": "texto",
-"t": "← PIAUÍ"
-},
-{
-"k": "texto",
-"t": "FORTALEZA →"
-},
-{
-"k": "texto",
-"t": "ESQUEMA SEM ESCALA"
 },
 {
 "k": "texto",
@@ -1989,6 +1989,10 @@
 },
 {
 "k": "atributo",
+"t": "Esquema do litoral, de leste para oeste: aeroporto de Jericoacoara a 2h30, Preá, Jericoacoara, Tatajuba, Camocim, Curimãs a 10 minutos, Bitupitá, e o aeroporto de Parnaíba a 1h45"
+},
+{
+"k": "atributo",
 "t": "Divisão da área: 8.814 metros quadrados em lotes, 2.465 de ruas com calçada e 1.116 de verde, clube de praia e wellness"
 },
 {
@@ -2026,10 +2030,6 @@
 {
 "k": "atributo",
 "t": "Vento em Bitupitá mês a mês: dias com vento de kite e vento médio à tarde. Temporada mais forte de agosto a dezembro, com pico em setembro, outubro e novembro."
-},
-{
-"k": "atributo",
-"t": "Esquema do litoral, de leste para oeste: aeroporto de Jericoacoara a 2h30, Preá, Jericoacoara, Tatajuba, Camocim, Curimãs a 10 minutos, Bitupitá, e o aeroporto de Parnaíba a 1h45"
 },
 {
 "k": "atributo",
