@@ -267,8 +267,14 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 .hero .linha-fina{display:grid;grid-template-columns:minmax(0,520px) auto;justify-content:space-between;align-items:end;gap:32px;margin-top:clamp(22px,4vh,44px)}
 .hero p{font-size:clamp(17px,1.5vw,21px);line-height:1.55;max-width:520px;text-shadow:0 1px 18px rgba(20,36,49,.6)}
 .hero .acoes{display:flex;flex-wrap:wrap;gap:12px}
-.hero .dunas{position:absolute;left:-2%;right:-2%;bottom:-2px;z-index:2;width:104%;height:clamp(90px,15vw,210px)}
-.hero .dunas.fundo{z-index:1;bottom:18px;opacity:.55}
+.hero .mare{position:absolute;left:0;right:0;bottom:-2px;z-index:2;height:clamp(110px,16vw,240px);overflow:hidden;pointer-events:none}
+.hero .mare svg{position:absolute;left:0;bottom:0;height:100%}
+.hero .mare .lava{width:200%;animation:mare 46s linear infinite}
+.hero .mare .lava.b{animation-duration:30s;animation-direction:reverse}
+.hero .mare .praia{width:100%}
+.hero .mare .espuma{fill:none;stroke:#FAF6EE;stroke-width:2.2;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.9}
+@keyframes mare{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.hero .mare .lava{animation:none}}
 .hero .canoa{position:absolute;z-index:2;right:clamp(16px,9vw,150px);bottom:clamp(96px,15vw,214px);width:clamp(84px,11vw,168px);color:var(--areia);opacity:.92;animation:balanco 7s ease-in-out infinite alternate;transform-origin:50% 90%}
 @keyframes balanco{from{rotate:-2.5deg}to{rotate:2.5deg}}
 .hero .role{position:absolute;z-index:4;left:50%;bottom:22px;translate:-50% 0;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:500;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--noite);text-decoration:none}
@@ -295,8 +301,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   </div>
   <div class="veu"></div>
   <svg class="canoa ilus" data-speed="0.18" viewBox="0 0 240 200" aria-hidden="true"><use href="#i-canoa"/></svg>
-  <svg class="dunas fundo" data-speed="0.1" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#E3D6C2" d="M0 120c120-50 260-70 420-40s270 60 430 30 300-90 590-30v120H0z"/></svg>
-  <svg class="dunas" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#EFE7DA" d="M0 150c160-60 330-30 520 0s330 40 520-10 280-40 400-10v70H0z"/></svg>
+  <div class="mare" aria-hidden="true">
+    <svg class="lava" viewBox="0 0 2880 200" preserveAspectRatio="none"><path fill="#FAF6EE" fill-opacity=".22" d="M0 70C240 30 480 30 720 70S1200 110 1440 70C1680 30 1920 30 2160 70S2640 110 2880 70V200H0z"/><path class="espuma" style="opacity:.45" d="M0 70C240 30 480 30 720 70S1200 110 1440 70C1680 30 1920 30 2160 70S2640 110 2880 70"/></svg>
+    <svg class="lava b" viewBox="0 0 2880 200" preserveAspectRatio="none"><path fill="#E3D6C2" fill-opacity=".9" d="M0 112C240 82 480 82 720 112S1200 142 1440 112C1680 82 1920 82 2160 112S2640 142 2880 112V200H0z"/><path class="espuma" style="opacity:.6" d="M0 112C240 82 480 82 720 112S1200 142 1440 112C1680 82 1920 82 2160 112S2640 142 2880 112"/></svg>
+    <svg class="praia" viewBox="0 0 1440 200" preserveAspectRatio="none"><path fill="#EFE7DA" d="M0 158c160-50 330-30 520 0s330 40 520-10 280-40 400-10v62H0z"/><path class="espuma" d="M0 158c160-50 330-30 520 0s330 40 520-10 280-40 400-10"/></svg>
+  </div>
   <div class="conteudo wrap" data-speed="0.12">
     <span class="eyebrow">29 lots · les pieds dans le sable</span>
     <h1>La Linea</h1>
