@@ -1005,6 +1005,90 @@
 },
 {
 "k": "texto",
+"t": "O vento ao longo do ano"
+},
+{
+"k": "texto",
+"t": "De agosto a dezembro sopra o vento alísio de leste. Em setembro, outubro e novembro, sete em cada dez dias têm vento para kite; de março a junho, a época é de chuva e vento fraco."
+},
+{
+"k": "texto",
+"t": "<1></1>dias com vento para kite (15 nós ou mais em alguma hora da tarde)"
+},
+{
+"k": "texto",
+"t": "<1></1>vento médio à tarde, em nós"
+},
+{
+"k": "texto",
+"t": "Média de 2015 a 2025, das 10h às 17h, no modelo climático ERA5 (Open-Meteo) para Bitupitá. O modelo costuma subestimar o vento na beira da praia: na areia, o vento sentido é mais forte."
+},
+{
+"k": "texto",
+"t": "dias"
+},
+{
+"k": "texto",
+"t": "nós"
+},
+{
+"k": "texto",
+"t": "jan"
+},
+{
+"k": "texto",
+"t": "fev"
+},
+{
+"k": "texto",
+"t": "mar"
+},
+{
+"k": "texto",
+"t": "abr"
+},
+{
+"k": "texto",
+"t": "mai"
+},
+{
+"k": "texto",
+"t": "jun"
+},
+{
+"k": "texto",
+"t": "jul"
+},
+{
+"k": "texto",
+"t": "ago"
+},
+{
+"k": "texto",
+"t": "set"
+},
+{
+"k": "texto",
+"t": "out"
+},
+{
+"k": "texto",
+"t": "nov"
+},
+{
+"k": "texto",
+"t": "dez"
+},
+{
+"k": "texto",
+"t": "Previsão para os próximos dias em Curimãs"
+},
+{
+"k": "texto",
+"t": "Previsão do <1>Windguru</1> para Curimãs, a praia vizinha. Atualiza sozinha."
+},
+{
+"k": "texto",
 "t": "Vizinha<1/>de Curimãs"
 },
 {
@@ -1946,6 +2030,10 @@
 {
 "k": "atributo",
 "t": "Praia larga com kites na areia e a vila ao fundo"
+},
+{
+"k": "atributo",
+"t": "Vento em Bitupitá mês a mês: dias com vento de kite e vento médio à tarde. Temporada mais forte de agosto a dezembro, com pico em setembro, outubro e novembro."
 },
 {
 "k": "atributo",

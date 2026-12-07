@@ -2169,6 +2169,30 @@ dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transfo
 .kite .fatos b{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.09em;font-size:17px;line-height:1.25}
 .kite .fatos span{font-size:15.5px;line-height:1.5;color:rgba(239,231,218,.82)}
 @media (max-width:820px){.kite .cab,.kite .fotos{grid-template-columns:1fr}.kite .fatos{grid-template-columns:1fr 1fr}}
+.kite .vento{margin-top:clamp(40px,6vw,72px);padding-top:clamp(28px,4vw,44px);border-top:1px solid rgba(239,231,218,.3);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,56px);align-items:start}
+.kite .vento h3{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(20px,2.2vw,28px);line-height:1.2;margin:0 0 12px;color:#F4EDE1}
+.kite .vento p{font-size:15.5px;line-height:1.55;color:rgba(239,231,218,.82);margin:0 0 12px}
+.kite .vento .leg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:rgba(239,231,218,.82);margin:4px 0 10px}
+.kite .vento .leg i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.kite .vento .leg .lb i{background:#D9A55B}.kite .vento .leg .ll i{height:3px;vertical-align:3px;background:#8FC1C7}
+.kite .vento small{display:block;font-size:12px;line-height:1.5;color:rgba(239,231,218,.6)}
+.kite .vchart{display:block;width:100%;height:auto}
+.kite .vchart .gr{stroke:rgba(239,231,218,.14);stroke-width:1}
+.kite .vchart .ax{fill:rgba(239,231,218,.62);font-family:var(--texto);font-size:13px}
+.kite .vchart .mes{text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+.kite .vchart .ak{fill:#8FC1C7}
+.kite .vchart .bf{fill:#D9A55B}.kite .vchart .bw{fill:rgba(217,165,91,.38)}
+.kite .vchart .vl{fill:#F4EDE1;font-family:var(--texto);font-size:12.5px;font-weight:500}
+.kite .vchart .ln{fill:none;stroke:#8FC1C7;stroke-width:2.5;stroke-linejoin:round}
+.kite .vchart .pt{fill:#8FC1C7}
+.kite .previsao{margin-top:clamp(28px,4vw,44px)}
+.kite .previsao h3{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(18px,1.8vw,22px);margin:0 0 12px;color:#F4EDE1}
+.kite .previsao .wg{background:#fff;border-radius:2px;padding:8px;overflow-x:auto;min-height:140px}
+.kite .previsao small{display:block;margin-top:8px;font-size:12px;color:rgba(239,231,218,.6)}
+.kite .previsao small a{color:var(--palha-clara)}
+@media (max-width:820px){.kite .vento{grid-template-columns:1fr}}
+.kite .vwrap{overflow-x:auto}
+@media (max-width:640px){.kite .vchart{min-width:640px}}
 </style>
 <section class="kite" id="kite">
   <div class="wrap">
@@ -2189,6 +2213,32 @@ dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transfo
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-prancha"/></svg><b>Kite storage at the front</b><span>Kite storage and a shaded deck at the tip of the village, facing the beach.</span></li>
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#k-horizonte"/></svg><b>Wide beach</b><span>Plenty of sand to rig and launch, and almost no one on the water.</span></li>
     </ul>
+    <div class="vento rv" id="vento">
+      <div>
+        <h3>The wind through the year</h3>
+        <p>From August to December the easterly trade wind blows. In September, October and November, seven days out of ten have kiteable wind; from March to June it is the rainy season, with light wind.</p>
+        <div class="leg"><span class="lb"><i></i>days with kiteable wind (15 knots or more in at least one afternoon hour)</span><span class="ll"><i></i>average afternoon wind, in knots</span></div>
+        <small>Average for 2015–2025, 10 am to 5 pm, from the ERA5 climate model (Open-Meteo) for Bitupitá. The model tends to underestimate wind at the shoreline: on the beach the wind is stronger.</small>
+      </div>
+      <div class="vwrap"><svg class="vchart" viewBox="0 0 960 340" role="img" aria-label="Wind in Bitupitá month by month: days with kiteable wind and average afternoon wind. Strongest season from August to December, peaking in September, October and November."><line x1="56" y1="292.0" x2="904" y2="292.0" class="gr"/><text x="48" y="296.0" class="ax" text-anchor="end">0%</text><line x1="56" y1="226.5" x2="904" y2="226.5" class="gr"/><text x="48" y="230.5" class="ax" text-anchor="end">25%</text><line x1="56" y1="161.0" x2="904" y2="161.0" class="gr"/><text x="48" y="165.0" class="ax" text-anchor="end">50%</text><line x1="56" y1="95.5" x2="904" y2="95.5" class="gr"/><text x="48" y="99.5" class="ax" text-anchor="end">75%</text><line x1="56" y1="30.0" x2="904" y2="30.0" class="gr"/><text x="48" y="34.0" class="ax" text-anchor="end">100%</text><text x="912" y="296.0" class="ax ak">0</text><text x="912" y="230.5" class="ax ak">5</text><text x="912" y="165.0" class="ax ak">10</text><text x="912" y="99.5" class="ax ak">15</text><text x="912" y="34.0" class="ax ak">20</text><text x="48" y="18" class="ax" text-anchor="end">days</text><text x="912" y="18" class="ax ak">knots</text><rect x="69.4" y="269.7" width="43.8" height="22.3" class="bw"/><text x="91.3" y="262.7" class="vl" text-anchor="middle">9%</text><text x="91.3" y="312" class="ax mes" text-anchor="middle">jan</text><rect x="140.1" y="279.4" width="43.8" height="12.6" class="bw"/><text x="162.0" y="312" class="ax mes" text-anchor="middle">feb</text><rect x="210.8" y="292.0" width="43.8" height="0.0" class="bw"/><text x="232.7" y="312" class="ax mes" text-anchor="middle">mar</text><rect x="281.4" y="292.0" width="43.8" height="0.0" class="bw"/><text x="303.3" y="312" class="ax mes" text-anchor="middle">apr</text><rect x="352.1" y="292.0" width="43.8" height="0.0" class="bw"/><text x="374.0" y="312" class="ax mes" text-anchor="middle">may</text><rect x="422.8" y="291.2" width="43.8" height="0.8" class="bw"/><text x="444.7" y="312" class="ax mes" text-anchor="middle">jun</text><rect x="493.4" y="272.8" width="43.8" height="19.2" class="bw"/><text x="515.3" y="265.8" class="vl" text-anchor="middle">7%</text><text x="515.3" y="312" class="ax mes" text-anchor="middle">jul</text><rect x="564.1" y="204.4" width="43.8" height="87.6" class="bf"/><text x="586.0" y="197.4" class="vl" text-anchor="middle">33%</text><text x="586.0" y="312" class="ax mes" text-anchor="middle">aug</text><rect x="634.8" y="107.8" width="43.8" height="184.2" class="bf"/><text x="656.7" y="100.8" class="vl" text-anchor="middle">70%</text><text x="656.7" y="312" class="ax mes" text-anchor="middle">sep</text><rect x="705.4" y="89.2" width="43.8" height="202.8" class="bf"/><text x="727.3" y="82.2" class="vl" text-anchor="middle">77%</text><text x="727.3" y="312" class="ax mes" text-anchor="middle">oct</text><rect x="776.1" y="124.5" width="43.8" height="167.5" class="bf"/><text x="798.0" y="117.5" class="vl" text-anchor="middle">64%</text><text x="798.0" y="312" class="ax mes" text-anchor="middle">nov</text><rect x="846.8" y="183.7" width="43.8" height="108.3" class="bf"/><text x="868.7" y="176.7" class="vl" text-anchor="middle">41%</text><text x="868.7" y="312" class="ax mes" text-anchor="middle">dec</text><polyline points="91.3,156.7 162.0,171.8 232.7,186.2 303.3,190.2 374.0,182.6 444.7,170.1 515.3,157.2 586.0,138.1 656.7,113.0 727.3,101.2 798.0,107.7 868.7,125.9" class="ln"/><circle cx="91.3" cy="156.7" r="3.5" class="pt"/><circle cx="162.0" cy="171.8" r="3.5" class="pt"/><circle cx="232.7" cy="186.2" r="3.5" class="pt"/><circle cx="303.3" cy="190.2" r="3.5" class="pt"/><circle cx="374.0" cy="182.6" r="3.5" class="pt"/><circle cx="444.7" cy="170.1" r="3.5" class="pt"/><circle cx="515.3" cy="157.2" r="3.5" class="pt"/><circle cx="586.0" cy="138.1" r="3.5" class="pt"/><circle cx="656.7" cy="113.0" r="3.5" class="pt"/><circle cx="727.3" cy="101.2" r="3.5" class="pt"/><circle cx="798.0" cy="107.7" r="3.5" class="pt"/><circle cx="868.7" cy="125.9" r="3.5" class="pt"/></svg></div>
+    </div>
+    <div class="previsao rv">
+      <h3>Forecast for the next days in Curimãs</h3>
+      <div class="wg" id="wg-prev"></div>
+      <small><a href="https://www.windguru.cz/206851" target="_blank" rel="noopener">Windguru</a> forecast for Curimãs, the neighbouring beach. Updates automatically.</small>
+    </div>
+    <script>
+    (function(){var alvo=document.getElementById('wg-prev'); if(!alvo)return; var feito=false;
+      function carrega(){ if(feito)return; feito=true;
+        var lg=(document.documentElement.lang||'pt').slice(0,2); var lng={pt:'pt',en:'en',fr:'fr',es:'es',it:'it'}[lg]||'en';
+        var uid='wg_fwdg_206851_100_'+Date.now();
+        var args=['s=206851','m=100','uid='+uid,'wj=knots','tj=c','waj=m','tij=cm','odh=0','doh=24','fhours=240','hrsm=2','vt=forecasts','lng='+lng,'idbs=1','p=WINDSPD,GUST,SMER,TMPE,CDC,APCP1s,RATING'];
+        var s=document.createElement('script'); s.id=uid; alvo.appendChild(s);
+        var w=document.createElement('script'); w.src='https://www.windguru.cz/js/widget.php?'+args.join('&'); alvo.appendChild(w);
+      }
+      if('IntersectionObserver' in window){ new IntersectionObserver(function(e,o){ if(e[0].isIntersecting){carrega();o.disconnect();} },{rootMargin:'600px'}).observe(alvo); } else carrega();
+    })();
+    </script>
   </div>
 </section>
 <!-- ================= LOCALIZAÇÃO ================= -->
