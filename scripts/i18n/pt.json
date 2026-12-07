@@ -77,7 +77,7 @@
 },
 {
 "k": "texto",
-"t": "Dois terrenos vizinhos, um só projeto: 29 lotes da rua de entrada até a praia. Os de trás são compactos, a partir de 250 m²; os da frente são maiores e mais exclusivos. Duas ruas internas em laço, duas vagas por casa e, na frente, guarderia de kite, gramado para armar o kite, deck com sombra e espaço wellness."
+"t": "Um só terreno de 1,2 hectare, da rua de entrada até a praia: 29 lotes. Os de trás são compactos, a partir de 250 m²; os da frente são maiores e mais exclusivos. Duas ruas internas em laço, duas vagas por casa e, na frente, guarderia de kite, gramado para armar o kite, deck com sombra e espaço wellness."
 },
 {
 "k": "texto",
@@ -89,7 +89,7 @@
 },
 {
 "k": "texto",
-"t": "Sobrevoo da maquete 3D com os dois terrenos. Imagens ilustrativas: mostram a ideia da vila, não o projeto final."
+"t": "Sobrevoo da maquete 3D da vila. Imagens ilustrativas: mostram a ideia da vila, não o projeto final."
 },
 {
 "k": "texto",
@@ -97,7 +97,7 @@
 },
 {
 "k": "texto",
-"t": "Os dois terrenos, os lotes e as ruas"
+"t": "O terreno, os lotes e as ruas"
 },
 {
 "k": "texto",
@@ -237,14 +237,6 @@
 },
 {
 "k": "texto",
-"t": "TERRENO BERNARDO · 5.238 m²"
-},
-{
-"k": "texto",
-"t": "TERRENO FUJITA · 7.157 m²"
-},
-{
-"k": "texto",
 "t": "ENTRADA"
 },
 {
@@ -261,7 +253,7 @@
 },
 {
 "k": "texto",
-"t": "ÁREA TOTAL 12.394,5 m² · terreno Bernardo 5.237,9 m² (levantamento de 27/01/2026) + terreno Fujita 7.156,7 m² (KMZ do proprietário)"
+"t": "ÁREA TOTAL 12.395 m² · 29 lotes, duas ruas internas em laço, clube de praia e espaço wellness"
 },
 {
 "k": "texto",
@@ -317,7 +309,7 @@
 },
 {
 "k": "texto",
-"t": "Estudo de implantação sobre o levantamento de 27/01/2026 (terreno Bernardo) e o KMZ do terreno vizinho (Fujita). As casas do croqui e da maquete são apenas representativas: sugestões de como ocupar cada lote. Os lotes de trás são menores e recebem casas de dois andares com terraço; os da frente são maiores e recebem casas térreas, para não tirar a vista de quem está atrás. Na frente, guarderia de kite, gramado para armar o kite, deck com sombra e um espaço wellness com spa, sauna, piscina e deck de yoga."
+"t": "Estudo de implantação preliminar. As casas do croqui e da maquete são apenas representativas: sugestões de como ocupar cada lote. Os lotes de trás são menores e recebem casas de dois andares com terraço; os da frente são maiores e recebem casas térreas, para não tirar a vista de quem está atrás. Na frente, guarderia de kite, gramado para armar o kite, deck com sombra e um espaço wellness com spa, sauna, piscina e deck de yoga."
 },
 {
 "k": "texto",
@@ -325,7 +317,7 @@
 },
 {
 "k": "texto",
-"t": "Os dois terrenos em 3D, com as casas e as ruas"
+"t": "A vila em 3D, com as casas e as ruas"
 },
 {
 "k": "texto",
@@ -473,7 +465,7 @@
 },
 {
 "k": "texto",
-"t": "Estudo preliminar. No terreno Bernardo, divisas e cotas vêm do levantamento; no terreno Fujita, as divisas vêm do KMZ e o relevo foi estimado. Lotes, ruas, casas, vagas e piscinas são simulação e dependem de projeto e aprovação. A vista não considera vizinhos nem vegetação."
+"t": "Estudo preliminar. Divisas e relevo vêm de levantamento e estimativa; lotes, ruas, casas, vagas e piscinas são simulação e dependem de projeto e aprovação. A vista não considera vizinhos nem vegetação."
 },
 {
 "k": "texto",
@@ -797,7 +789,7 @@
 },
 {
 "k": "texto",
-"t": "Área total dos dois terrenos"
+"t": "Área total do terreno"
 },
 {
 "k": "texto",
@@ -829,7 +821,7 @@
 },
 {
 "k": "texto",
-"t": "No novo zoneamento de Barroquinha, <1>os dois terrenos</1> ficam em <2>Área Urbana Consolidada</2> (99,9% e 99,3%), dentro da Zona de Uso Predominantemente Urbano do Distrito de Bitupitá."
+"t": "No novo zoneamento de Barroquinha, <1>o terreno</1> fica em <2>Área Urbana Consolidada</2>, dentro da Zona de Uso Predominantemente Urbano do Distrito de Bitupitá."
 },
 {
 "k": "texto",
@@ -1725,7 +1717,7 @@
 },
 {
 "k": "atributo",
-"t": "Vídeo conceito: sobrevoo da maquete 3D do La Linea com os dois terrenos, da rua de entrada até o clube de praia, o espaço wellness e o mar"
+"t": "Vídeo conceito: sobrevoo da maquete 3D do La Linea, da rua de entrada até o clube de praia, o espaço wellness e o mar"
 },
 {
 "k": "atributo",
@@ -1745,7 +1737,7 @@
 },
 {
 "k": "atributo",
-"t": "Croqui 2D do La Linea com os dois terrenos: 29 lotes, duas ruas internas em laço, casas sugeridas, vagas, piscinas e, na frente, guarderia de kite, gramado, deck e espaço wellness. Praia à direita."
+"t": "Croqui 2D do La Linea: 29 lotes, duas ruas internas em laço, casas sugeridas, vagas, piscinas e, na frente, guarderia de kite, gramado, deck e espaço wellness. Praia à direita."
 },
 {
 "k": "atributo",
@@ -1881,7 +1873,7 @@
 },
 {
 "k": "atributo",
-"t": "Maquete 3D dos dois terrenos com relevo, 29 casas sugeridas, duas ruas internas, vagas, clube de praia, espaço wellness e mar ao fundo. Arraste para girar."
+"t": "Maquete 3D do terreno com relevo, 29 casas sugeridas, duas ruas internas, vagas, clube de praia, espaço wellness e mar ao fundo. Arraste para girar."
 },
 {
 "k": "whatsapp",
