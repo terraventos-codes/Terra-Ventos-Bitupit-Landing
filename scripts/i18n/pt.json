@@ -33,7 +33,7 @@
 },
 {
 "k": "texto",
-"t": "29 lotes · pé na areia"
+"t": "21 lotes · pé na areia"
 },
 {
 "k": "texto",
@@ -57,7 +57,7 @@
 },
 {
 "k": "texto",
-"t": "<1>A praia vizinha de Curimãs.</1> 29 lotes numa vila pé na areia, ao lado de uma vila de pescadores, a 10 minutos dali. Seu refúgio particular. Seu melhor investimento."
+"t": "<1>A praia vizinha de Curimãs.</1> 21 lotes numa vila pé na areia, ao lado de uma vila de pescadores, a 10 minutos dali. Seu refúgio particular. Seu melhor investimento."
 },
 {
 "k": "texto",
@@ -73,11 +73,11 @@
 },
 {
 "k": "texto",
-"t": "29 lotes,<1/>da rua até a areia"
+"t": "21 lotes,<1/>da rua até a areia"
 },
 {
 "k": "texto",
-"t": "Um só terreno de 1,2 hectare, da rua de entrada até a praia: 29 lotes. Os de trás são compactos, a partir de 250 m²; os da frente são maiores e mais exclusivos. Duas ruas internas em laço, duas vagas por casa e, na frente, guarderia de kite, gramado para armar o kite, deck com sombra e espaço wellness."
+"t": "Um só terreno de 1,2 hectare, da rua de entrada até a praia: 21 lotes. Os de trás são compactos, a partir de 288 m²; os da frente são maiores e mais exclusivos. Uma única rua interna com balão de retorno, um quarto do terreno em área verde, duas vagas por casa e, na frente, guarderia de kite, gramado para armar o kite, deck com sombra e espaço wellness."
 },
 {
 "k": "texto",
@@ -113,23 +113,19 @@
 },
 {
 "k": "texto",
-"t": "piso 7,7"
+"t": "piso 9,5"
 },
 {
 "k": "texto",
-"t": "piso 6,8"
+"t": "piso 8,4"
 },
 {
 "k": "texto",
-"t": "piso 7,1"
+"t": "piso 7,2"
 },
 {
 "k": "texto",
-"t": "piso 8,8"
-},
-{
-"k": "texto",
-"t": "piso 10,2"
+"t": "piso 8,5"
 },
 {
 "k": "texto",
@@ -137,15 +133,7 @@
 },
 {
 "k": "texto",
-"t": "piso 7,8"
-},
-{
-"k": "texto",
-"t": "piso 7,4"
-},
-{
-"k": "texto",
-"t": "piso 9,8"
+"t": "piso 7,9"
 },
 {
 "k": "texto",
@@ -153,15 +141,11 @@
 },
 {
 "k": "texto",
-"t": "piso 6,9"
+"t": "piso 6,0"
 },
 {
 "k": "texto",
-"t": "piso 6,1"
-},
-{
-"k": "texto",
-"t": "piso 7,5"
+"t": "piso 5,3"
 },
 {
 "k": "texto",
@@ -169,7 +153,19 @@
 },
 {
 "k": "texto",
-"t": "piso 6,7"
+"t": "piso 4,8"
+},
+{
+"k": "texto",
+"t": "piso 4,2"
+},
+{
+"k": "texto",
+"t": "piso 8,8"
+},
+{
+"k": "texto",
+"t": "piso 7,7"
 },
 {
 "k": "texto",
@@ -177,23 +173,23 @@
 },
 {
 "k": "texto",
-"t": "piso 6,2"
-},
-{
-"k": "texto",
-"t": "piso 6,0"
-},
-{
-"k": "texto",
-"t": "piso 7,6"
-},
-{
-"k": "texto",
 "t": "piso 10,1"
 },
 {
 "k": "texto",
+"t": "piso 8,3"
+},
+{
+"k": "texto",
+"t": "piso 6,3"
+},
+{
+"k": "texto",
 "t": "piso 6,5"
+},
+{
+"k": "texto",
+"t": "piso 5,9"
 },
 {
 "k": "texto",
@@ -241,11 +237,19 @@
 },
 {
 "k": "texto",
-"t": "RUA 1 · 8 m"
+"t": "RUA ÚNICA · 8 m"
 },
 {
 "k": "texto",
-"t": "RUA 2 · 7 m"
+"t": "BALÃO"
+},
+{
+"k": "texto",
+"t": "ÁREA VERDE"
+},
+{
+"k": "texto",
+"t": "3.099 m² · 25% do terreno"
 },
 {
 "k": "texto",
@@ -253,11 +257,11 @@
 },
 {
 "k": "texto",
-"t": "ÁREA TOTAL 12.395 m² · 29 lotes, duas ruas internas em laço, clube de praia e espaço wellness"
+"t": "ÁREA TOTAL 12.395 m² · 21 lotes, uma rua interna com balão de retorno, área verde, clube de praia e espaço wellness"
 },
 {
 "k": "texto",
-"t": "Lotes 8.813,9 m² · ruas e praça 2.464,6 m² · verde e áreas de lazer 1.115,9 m². Estudo preliminar: medidas aproximadas, sujeitas a projeto e aprovação."
+"t": "Lotes 7.267,9 m² · rua e balão 1.468,5 m² · área verde 3.098,6 m² (25%) · clube de praia 559,5 m². Frente × fundo de cada lote em metros. Estudo preliminar: medidas aproximadas, sujeitas a projeto e aprovação."
 },
 {
 "k": "texto",
@@ -289,11 +293,15 @@
 },
 {
 "k": "texto",
-"t": "<1></1>rua 1 com 8 m e rua 2 com 7 m, em laço"
+"t": "<1></1>rua única de 8 m"
 },
 {
 "k": "texto",
-"t": "<1></1>praça de retorno, piso de concregrama"
+"t": "<1></1>área verde: 25% do terreno"
+},
+{
+"k": "texto",
+"t": "<1></1>balão de retorno, piso de concregrama"
 },
 {
 "k": "texto",
@@ -369,19 +377,19 @@
 },
 {
 "k": "texto",
-"t": "casa 07 · terraço"
+"t": "casa 07 · térreo"
 },
 {
 "k": "texto",
-"t": "casa 08 · terraço"
+"t": "casa 08 · térreo"
 },
 {
 "k": "texto",
-"t": "casa 09 · terraço"
+"t": "casa 09 · térreo"
 },
 {
 "k": "texto",
-"t": "casa 10 · terraço"
+"t": "casa 10 · térreo"
 },
 {
 "k": "texto",
@@ -389,15 +397,15 @@
 },
 {
 "k": "texto",
-"t": "casa 12 · térreo"
+"t": "casa 12 · terraço"
 },
 {
 "k": "texto",
-"t": "casa 13 · térreo"
+"t": "casa 13 · terraço"
 },
 {
 "k": "texto",
-"t": "casa 14 · térreo"
+"t": "casa 14 · terraço"
 },
 {
 "k": "texto",
@@ -413,11 +421,11 @@
 },
 {
 "k": "texto",
-"t": "casa 18 · terraço"
+"t": "casa 18 · térreo"
 },
 {
 "k": "texto",
-"t": "casa 19 · terraço"
+"t": "casa 19 · térreo"
 },
 {
 "k": "texto",
@@ -426,38 +434,6 @@
 {
 "k": "texto",
 "t": "casa 21 · térreo"
-},
-{
-"k": "texto",
-"t": "casa 22 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 23 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 24 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 25 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 26 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 27 · terraço"
-},
-{
-"k": "texto",
-"t": "casa 28 · térreo"
-},
-{
-"k": "texto",
-"t": "casa 29 · térreo"
 },
 {
 "k": "texto",
@@ -493,11 +469,15 @@
 },
 {
 "k": "texto",
+"t": "Frente × fundo"
+},
+{
+"k": "texto",
 "t": "Valor"
 },
 {
 "k": "texto",
-"t": "14<1>Lote Master</1><2></2>"
+"t": "11<1>Lote Master</1><2></2>"
 },
 {
 "k": "texto",
@@ -581,7 +561,7 @@
 },
 {
 "k": "texto",
-"t": "Lotes 11 a 14, 20, 21, 28 e 29"
+"t": "Lotes 07 a 11 e 18 a 21"
 },
 {
 "k": "texto",
@@ -641,7 +621,7 @@
 },
 {
 "k": "texto",
-"t": "Lotes 01 a 10, 15 a 19 e 22 a 27"
+"t": "Lotes 01 a 06 e 12 a 17"
 },
 {
 "k": "texto",
@@ -873,23 +853,23 @@
 },
 {
 "k": "texto",
-"t": "Em 29 lotes"
+"t": "Em 21 lotes"
 },
 {
 "k": "texto",
-"t": "Ruas, verde e clube de praia"
+"t": "Rua, área verde e clube de praia"
 },
 {
 "k": "texto",
-"t": "Lotes · 8.814 m²"
+"t": "Lotes · 7.268 m²"
 },
 {
 "k": "texto",
-"t": "Ruas e calçadas · 2.465 m²"
+"t": "Rua e calçadas · 1.469 m²"
 },
 {
 "k": "texto",
-"t": "Verde, clube e wellness · 1.116 m²"
+"t": "Área verde (25%), clube e wellness · 3.659 m²"
 },
 {
 "k": "texto",
@@ -909,7 +889,7 @@
 },
 {
 "k": "texto",
-"t": "Lote mínimo de 125 m², então os 29 lotes atendem com folga"
+"t": "Lote mínimo de 125 m², então os 21 lotes atendem com folga"
 },
 {
 "k": "texto",
@@ -1021,7 +1001,7 @@
 },
 {
 "k": "texto",
-"t": "29 lotes com clube de praia e espaço wellness"
+"t": "21 lotes com clube de praia e espaço wellness"
 },
 {
 "k": "texto",
@@ -1677,7 +1657,7 @@
 },
 {
 "k": "meta",
-"t": "Ceará Natural West Curimãs / Bitupitá. 29 lotes numa vila pé na areia, com clube de praia e espaço wellness. Seu melhor investimento, seu estilo de vida."
+"t": "Ceará Natural West Curimãs / Bitupitá. 21 lotes numa vila pé na areia, com clube de praia e espaço wellness. Seu melhor investimento, seu estilo de vida."
 },
 {
 "k": "meta",
@@ -1737,123 +1717,91 @@
 },
 {
 "k": "atributo",
-"t": "Croqui 2D do La Linea: 29 lotes, duas ruas internas em laço, casas sugeridas, vagas, piscinas e, na frente, guarderia de kite, gramado, deck e espaço wellness. Praia à direita."
+"t": "Croqui 2D do La Linea: 21 lotes, uma rua interna com balão de retorno, área verde, casas sugeridas, vagas, piscinas e, na frente, guarderia de kite, gramado, deck e espaço wellness. Praia à direita."
 },
 {
 "k": "atributo",
-"t": "Lote 1, 250,0 metros quadrados"
+"t": "Lote 1, 288,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 2, 250,0 metros quadrados"
+"t": "Lote 2, 288,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 3, 250,0 metros quadrados"
+"t": "Lote 3, 288,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 4, 250,0 metros quadrados"
+"t": "Lote 4, 288,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 5, 250,0 metros quadrados"
+"t": "Lote 5, 324,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 6, 250,0 metros quadrados"
+"t": "Lote 6, 324,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 7, 250,0 metros quadrados"
+"t": "Lote 7, 324,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 8, 290,0 metros quadrados"
+"t": "Lote 8, 378,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 9, 290,0 metros quadrados"
+"t": "Lote 9, 498,5 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 10, 290,0 metros quadrados"
+"t": "Lote 10, 498,5 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 11, 290,0 metros quadrados"
+"t": "Lote 11, 498,5 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 12, 340,0 metros quadrados"
+"t": "Lote 12, 303,6 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 13, 360,8 metros quadrados"
+"t": "Lote 13, 300,8 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 14, 714,1 metros quadrados"
+"t": "Lote 14, 298,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 15, 255,0 metros quadrados"
+"t": "Lote 15, 295,2 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 16, 255,0 metros quadrados"
+"t": "Lote 16, 328,8 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 17, 255,0 metros quadrados"
+"t": "Lote 17, 321,5 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 18, 255,0 metros quadrados"
+"t": "Lote 18, 311,0 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 19, 290,0 metros quadrados"
+"t": "Lote 19, 349,6 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 20, 290,0 metros quadrados"
+"t": "Lote 20, 335,4 metros quadrados"
 },
 {
 "k": "atributo",
-"t": "Lote 21, 283,7 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 22, 402,4 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 23, 255,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 24, 255,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 25, 255,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 26, 255,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 27, 300,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 28, 300,0 metros quadrados"
-},
-{
-"k": "atributo",
-"t": "Lote 29, 582,9 metros quadrados"
+"t": "Lote 21, 426,5 metros quadrados"
 },
 {
 "k": "atributo",
@@ -1873,7 +1821,7 @@
 },
 {
 "k": "atributo",
-"t": "Maquete 3D do terreno com relevo, 29 casas sugeridas, duas ruas internas, vagas, clube de praia, espaço wellness e mar ao fundo. Arraste para girar."
+"t": "Maquete 3D do terreno com relevo, 21 casas sugeridas, uma rua interna, vagas, clube de praia, espaço wellness e mar ao fundo. Arraste para girar."
 },
 {
 "k": "whatsapp",
@@ -1993,7 +1941,7 @@
 },
 {
 "k": "atributo",
-"t": "Divisão da área: 8.814 metros quadrados em lotes, 2.465 de ruas com calçada e 1.116 de verde, clube de praia e wellness"
+"t": "Divisão da área: 7.268 metros quadrados em lotes, 1.469 de rua com calçada e 3.659 de área verde, clube de praia e wellness"
 },
 {
 "k": "atributo",
